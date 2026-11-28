@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bali Cards Hub</title>
+<style>
+:root {
+  --bg: #f7f1e6; --surface: #fffaf1; --ink: #2a1f17; --muted: #75665a; --line: #e3d6c1;
+  --accent: #a8431f; --accent-ink: #fff; --gold: #b98a2c; --done: #3f7a4d; --doing: #b98a2c;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #17120e; --surface: #211a14; --ink: #f1e7d8; --muted: #a99886; --line: #3a2e24;
+    --accent: #e0774d; --accent-ink: #1a120c; --gold: #d9ae55; --done: #7fbf8e; --doing: #d9ae55; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+h1, h2, h3 { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif; font-weight: 600; line-height: 1.2; margin: 0; }
+header.top { padding: 28px 16px 0; max-width: 1180px; margin: 0 auto; }
+.eyebrow { color: var(--accent); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; }
+h1 { font-size: clamp(28px, 5vw, 40px); margin-top: 4px; }
+.lede { color: var(--muted); max-width: 60ch; margin: 8px 0 0; }
+nav { display: flex; gap: 4px; margin-top: 20px; border-bottom: 1px solid var(--line); overflow-x: auto; }
+nav button { background: none; border: 0; border-bottom: 3px solid transparent; color: var(--muted); font: inherit; font-weight: 600; padding: 10px 14px; cursor: pointer; white-space: nowrap; }
+nav button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--accent); }
+nav button .n { font-weight: 400; color: var(--muted); margin-left: 4px; }
+main { max-width: 1180px; margin: 0 auto; padding: 24px 16px 64px; }
+section[hidden] { display: none; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-bottom: 20px; }
+.stat { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+.stat b { display: block; font: 600 28px/1.1 Georgia, serif; }
+.stat span { color: var(--muted); font-size: 13px; }
+.filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; align-items: center; }
+.filters .label { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; width: 62px; }
+.chip { border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 4px 11px; font: inherit; font-size: 13px; cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.chip i { font-style: normal; opacity: .7; margin-left: 4px; }
+input[type=search] { font: inherit; padding: 7px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); width: min(100%, 280px); margin-bottom: 12px; }
+h2.group { font-size: 20px; margin: 28px 0 4px; }
+.groupnote { color: var(--muted); font-size: 14px; margin: 0 0 12px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 0; overflow: hidden; text-align: left; font: inherit; color: inherit; cursor: pointer; display: flex; flex-direction: column; transition: transform .12s, box-shadow .12s; }
+.card:hover, .card:focus-visible { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,.14); outline: none; }
+.art { aspect-ratio: 5 / 7; display: grid; place-items: center; position: relative; background: linear-gradient(160deg, var(--c1), var(--c2)); color: rgba(255,255,255,.92); }
+.art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.art .glyph { font: 600 44px Georgia, serif; text-shadow: 0 2px 10px rgba(0,0,0,.25); }
+.art .ring { position: absolute; inset: 9px; border: 1px solid rgba(255,255,255,.45); border-radius: 6px; }
+.art .ph { position: absolute; bottom: 14px; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; opacity: .8; }
+.card .body { padding: 10px 12px 12px; }
+.card .name { font: 600 15px/1.25 Georgia, serif; }
+.card .meta { color: var(--muted); font-size: 12px; margin-top: 4px; }
+.pill { display: inline-block; font-size: 11px; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+.pill.ok { color: var(--done); border-color: var(--done); }
+.pill.doing { color: var(--doing); border-color: var(--doing); }
+.empty { border: 1px dashed var(--line); border-radius: 12px; padding: 28px 18px; color: var(--muted); text-align: center; }
+.empty code { background: var(--surface); padding: 1px 6px; border-radius: 4px; }
+.streams { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+.stream { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+.stream h3 { font-size: 18px; text-transform: capitalize; display: flex; justify-content: space-between; align-items: baseline; }
+.stream h3 small { font: 400 13px system-ui, sans-serif; color: var(--muted); text-transform: none; }
+.bar { height: 6px; background: var(--line); border-radius: 3px; margin: 10px 0 12px; overflow: hidden; display: flex; }
+.bar .d { background: var(--done); } .bar .g { background: var(--doing); }
+.stream ul { list-style: none; margin: 0; padding: 0; }
+.stream li { display: grid; grid-template-columns: 20px 1fr; gap: 6px; padding: 5px 0; font-size: 14px; border-top: 1px solid var(--line); }
+.stream li.done .t { color: var(--muted); text-decoration: line-through; }
+.stream li .sub { color: var(--muted); font-size: 12px; }
+.tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+dialog { border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--ink); padding: 0; width: min(680px, calc(100vw - 32px)); max-height: calc(100vh - 48px); }
+dialog::backdrop { background: rgba(20,12,6,.55); }
+.dlg { padding: 22px 24px 26px; }
+.dlg .close { float: right; background: none; border: 1px solid var(--line); color: var(--ink); border-radius: 999px; width: 32px; height: 32px; font-size: 16px; cursor: pointer; }
+.dlg h2 { font-size: 26px; margin: 4px 0 8px; }
+.dlg .pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.dlg h3 { font-size: 13px; font-family: system-ui, sans-serif; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); margin: 18px 0 4px; }
+.dlg p { margin: 0 0 8px; white-space: pre-wrap; }
+.dlg .file { margin-top: 18px; font-size: 13px; color: var(--muted); }
+footer { max-width: 1180px; margin: 0 auto; padding: 0 16px 40px; color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="eyebrow">Working hub</div>
+  <h1>Bali Cards</h1>
+  <p class="lede">An oracle deck rooted in Bali, made with Balinese artists. This page shows where everything stands. It updates itself whenever the shared repository changes.</p>
+  <nav role="tablist" id="tabs"></nav>
+</header>
+<main>
+  <section id="cards"></section>
+  <section id="artists" hidden></section>
+  <section id="plan" hidden></section>
+  <section id="stores" hidden></section>
+  <section id="budget" hidden></section>
+</main>
+<footer id="foot"></footer>
+<dialog id="dlg"><div class="dlg" id="dlgbody"></div></dialog>
+<script>
+const THEME_COLORS = {
+  'nawa-sanga': ['#7a3b8f', '#d98a3a'], 'water': ['#1f6f8b', '#6fc3c9'], 'calendar': ['#2b3a67', '#8f9fd6'],
+  'ceremony': ['#a8431f', '#e0a94f'], 'offerings': ['#c2566b', '#f0c26a'], 'deities-and-spirits': ['#8a2c2c', '#d9963f'],
+  'nature': ['#2f6b3f', '#9cc56b'], 'arts': ['#8b5a1e', '#d9b45a'], 'philosophy': ['#3d4a52', '#a8b5ae'], 'daily-life': ['#7a5a3a', '#cfae86'],
+};
+const STATUS = [
+  ['final', 'Final', 'Approved by a cultural advisor and locked for print.'],
+  ['review', 'In cultural review', 'Text is complete and waiting for an advisor.'],
+  ['writing', 'Being written', 'Someone is writing the full meaning and guidance.'],
+  ['shortlisted', 'Shortlisted', 'In the running for the final deck.'],
+  ['brainstorm', 'Brainstorm', 'Raw ideas. We want far more of these than we need.'],
+  ['parked', 'Parked', 'Not in this edition, kept for later.'],
+];
+const el = (tag, props = {}, ...kids) => {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) {
+    if (k === 'class') n.className = v; else if (k === 'text') n.textContent = v;
+    else if (k.startsWith('on')) n.addEventListener(k.slice(2), v); else if (v !== false && v != null) n.setAttribute(k, v);
+  }
+  for (const k of kids.flat()) if (k != null && k !== false) n.append(k);
+  return n;
+};
+const nice = s => (s || '').replace(/-/g, ' ').replace(/^./, c => c.toUpperCase());
+const safeUrl = u => /^https:\/\//i.test(u || '') ? u : null;
+let DATA, statusFilter = 'all', themeFilter = 'all', query = '';
+
+function tabs() {
+  const defs = [['cards', 'Cards', DATA.cards.length], ['artists', 'Artists', DATA.artists.length], ['plan', 'Plan', null], ['stores', 'Stores', DATA.stores.length], ['budget', 'Budget', null]];
+  const nav = document.getElementById('tabs');
+  const show = id => {
+    for (const [d] of defs) document.getElementById(d).hidden = d !== id;
+    for (const b of nav.children) b.setAttribute('aria-selected', b.dataset.id === id);
+    try { history.replaceState(null, '', '#' + id); } catch (e) {}
+  };
+  for (const [id, label, n] of defs)
+    nav.append(el('button', { role: 'tab', 'data-id': id, onclick: () => show(id) }, label, n != null && el('span', { class: 'n', text: n })));
+  const start = location.hash.slice(1);
+  show(defs.some(d => d[0] === start) ? start : 'cards');
+}
+
+function cardTile(c) {
+  const [c1, c2] = THEME_COLORS[c.theme] || ['#555', '#999'];
+  const img = safeUrl(c.image);
+  const art = el('div', { class: 'art', style: `--c1:${c1};--c2:${c2}` },
+    el('div', { class: 'ring' }), el('div', { class: 'glyph', text: (c.name || '?').trim()[0] }),
+    img ? el('img', { src: img, alt: '', loading: 'lazy', onerror: e => e.target.remove() }) : el('div', { class: 'ph', text: 'Placeholder' }));
+  return el('button', { class: 'card', onclick: () => openCard(c) }, art,
+    el('div', { class: 'body' }, el('div', { class: 'name', text: c.name }),
+      el('div', { class: 'meta', text: nice(c.theme) + (c.artist ? ' · ' + c.artist : '') })));
+}
+
+function openCard(c) {
+  const body = document.getElementById('dlgbody');
+  const dlg = document.getElementById('dlg');
+  body.replaceChildren(
+    el('button', { class: 'close', 'aria-label': 'Close', onclick: () => dlg.close(), text: '✕' }),
+    el('div', { class: 'eyebrow', text: nice(c.theme) }),
+    el('h2', { text: c.name }),
+    el('div', { class: 'pills' },
+      el('span', { class: 'pill', text: 'Status: ' + nice(c.status) }),
+      el('span', { class: 'pill' + (c.advisor_review === 'approved' ? ' ok' : ''), text: 'Advisor review: ' + (c.advisor_review || 'pending') }),
+      el('span', { class: 'pill', text: 'Artist: ' + (c.artist || 'not chosen') }),
+      c.proposed_by && el('span', { class: 'pill', text: 'Proposed by: ' + c.proposed_by })),
+    c.sections.filter(s => s.text).map(s => [el('h3', { text: s.title }), el('p', { text: s.text })]),
+    el('div', { class: 'file', text: 'To edit, change the file cards/' + c.id + '.md in the repository.' }));
+  dlg.showModal();
+}
+
+function renderCards() {
+  const root = document.getElementById('cards');
+  const count = s => DATA.cards.filter(c => c.status === s).length;
+  const inPlay = DATA.cards.filter(c => c.status !== 'parked').length;
+  const stats = el('div', { class: 'stats' },
+    [[inPlay, 'ideas in play'], [count('shortlisted') + count('writing') + count('review'), 'shortlisted or in progress'],
+     [count('final') + ' / ' + DATA.targetCards, 'final cards'], [DATA.cards.filter(c => c.artist).length, 'paired with an artist']]
+      .map(([n, l]) => el('div', { class: 'stat' }, el('b', { text: n }), el('span', { text: l }))));
+  const chip = (label, n, on, fn) => el('button', { class: 'chip', 'aria-pressed': on, onclick: fn }, label, el('i', { text: n }));
+  const fStatus = el('div', { class: 'filters' }, el('span', { class: 'label', text: 'Status' }),
+    chip('All', DATA.cards.length, statusFilter === 'all', () => { statusFilter = 'all'; renderCards(); }),
+    STATUS.filter(s => count(s[0])).map(s => chip(s[1], count(s[0]), statusFilter === s[0], () => { statusFilter = s[0]; renderCards(); })));
+  const fTheme = el('div', { class: 'filters' }, el('span', { class: 'label', text: 'Theme' }),
+    chip('All', DATA.cards.length, themeFilter === 'all', () => { themeFilter = 'all'; renderCards(); }),
+    DATA.themes.map(t => chip(nice(t.id), DATA.cards.filter(c => c.theme === t.id).length, themeFilter === t.id, () => { themeFilter = t.id; renderCards(); })));
+  const search = el('input', { type: 'search', placeholder: 'Search cards', 'aria-label': 'Search cards', value: query,
+    oninput: e => { query = e.target.value; renderCards(); document.querySelector('#cards input').focus(); } });
+  const q = query.trim().toLowerCase();
+  const match = c => (statusFilter === 'all' || c.status === statusFilter) && (themeFilter === 'all' || c.theme === themeFilter) &&
+    (!q || (c.name + ' ' + c.sections.map(s => s.text).join(' ')).toLowerCase().includes(q));
+  const groups = STATUS.map(([id, label, note]) => {
+    const list = DATA.cards.filter(c => c.status === id && match(c));
+    return list.length ? [el('h2', { class: 'group', text: `${label} (${list.length})` }), el('p', { class: 'groupnote', text: note }), el('div', { class: 'grid' }, list.map(cardTile))] : [];
+  }).flat();
+  root.replaceChildren(stats, search, fStatus, fTheme, ...(groups.length ? groups : [el('div', { class: 'empty', text: 'No cards match these filters.' })]));
+  const s = root.querySelector('input'); s.setSelectionRange(query.length, query.length);
+}
+
+function renderArtists() {
+  const root = document.getElementById('artists');
+  if (!DATA.artists.length) return root.replaceChildren(el('div', { class: 'empty' }, 'No artists yet. Add one by copying ', el('code', { text: 'artists/_TEMPLATE.md' }), ' in the repository.'));
+  root.replaceChildren(el('div', { class: 'grid', style: 'grid-template-columns:repeat(auto-fill,minmax(240px,1fr))' }, DATA.artists.map(a => {
+    const site = safeUrl(a.website);
+    return el('div', { class: 'stream' }, el('h3', {}, a.name, el('small', { text: nice(a.status) })),
+      el('p', { class: 'groupnote', text: [a.village, a.style].filter(Boolean).join(' · ') }),
+      a.sections.filter(s => s.title === 'About' && s.text).map(s => el('p', { text: s.text, style: 'font-size:14px;margin:0 0 8px' })),
+      el('p', { class: 'groupnote', text: 'Cards: ' + (DATA.cards.filter(c => c.artist === a.name).map(c => c.name).join(', ') || 'none yet') }),
+      site && el('a', { href: site, rel: 'noopener', target: '_blank', text: 'Website' }));
+  })));
+}
+
+function renderPlan() {
+  const root = document.getElementById('plan');
+  const streams = [...new Set(DATA.tasks.map(t => t.workstream))];
+  const done = DATA.tasks.filter(t => t.status === 'done').length;
+  root.replaceChildren(
+    el('div', { class: 'stats' }, [[done + ' / ' + DATA.tasks.length, 'tasks done'], [DATA.tasks.filter(t => t.status === 'doing').length, 'in progress'], [DATA.tasks.filter(t => !t.owner && t.status !== 'done').length, 'open tasks with no owner']]
+      .map(([n, l]) => el('div', { class: 'stat' }, el('b', { text: n }), el('span', { text: l })))),
+    el('div', { class: 'streams' }, streams.map(s => {
+      const ts = DATA.tasks.filter(t => t.workstream === s), d = ts.filter(t => t.status === 'done').length, g = ts.filter(t => t.status === 'doing').length;
+      return el('div', { class: 'stream' }, el('h3', {}, s, el('small', { text: `${d} of ${ts.length} done` })),
+        el('div', { class: 'bar' }, el('div', { class: 'd', style: `width:${d / ts.length * 100}%` }), el('div', { class: 'g', style: `width:${g / ts.length * 100}%` })),
+        el('ul', {}, ts.map(t => el('li', { class: t.status }, el('span', { text: t.status === 'done' ? '✓' : t.status === 'doing' ? '●' : '○', title: t.status }),
+          el('div', {}, el('div', { class: 't', text: t.task }), (t.owner || t.notes) && el('div', { class: 'sub', text: [t.owner, t.notes].filter(Boolean).join(' · ') }))))));
+    })));
+}
+
+function table(rows, cols, emptyFile) {
+  if (!rows.length) return el('div', { class: 'empty' }, 'Nothing here yet. Add rows to ', el('code', { text: emptyFile }), ' in the repository.');
+  return el('div', { class: 'tablewrap' }, el('table', {}, el('thead', {}, el('tr', {}, cols.map(c => el('th', { text: c[1] })))),
+    el('tbody', {}, rows.map(r => el('tr', {}, cols.map(c => el('td', { class: c[2] ? 'num' : '', text: c[2] ? c[2](r[c[0]]) : r[c[0]] })))))));
+}
+function renderStores() {
+  document.getElementById('stores').replaceChildren(table(DATA.stores, [['name', 'Store'], ['area', 'Area'], ['type', 'Type'], ['status', 'Status'], ['owner', 'Who is on it'], ['notes', 'Notes']], 'stores/stores.csv'));
+}
+function renderBudget() {
+  const idr = v => { const n = Number(String(v).replace(/[^\d.-]/g, '')); return v && !isNaN(n) ? 'Rp ' + n.toLocaleString('en-US') : (v || ''); };
+  const total = DATA.budget.reduce((s, r) => s + (Number(String(r.amount_idr).replace(/[^\d.-]/g, '')) || 0), 0);
+  document.getElementById('budget').replaceChildren(
+    DATA.budget.length ? el('div', { class: 'stats' }, el('div', { class: 'stat' }, el('b', { text: idr(total) }), el('span', { text: 'total of all lines' }))) : null,
+    table(DATA.budget, [['item', 'Item'], ['category', 'Category'], ['amount_idr', 'Amount', idr], ['status', 'Status'], ['notes', 'Notes']], 'budget/budget.csv'));
+}
+
+fetch('data.json', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+  DATA = d; tabs(); renderCards(); renderArtists(); renderPlan(); renderStores(); renderBudget();
+  document.getElementById('foot').textContent = 'Last built ' + new Date(d.built).toLocaleString();
+  document.getElementById('dlg').addEventListener('click', e => { if (e.target.id === 'dlg') e.target.close(); });
+}).catch(() => {
+  document.getElementById('cards').replaceChildren(el('div', { class: 'empty' }, 'The site data could not be loaded. Run ', el('code', { text: 'node scripts/build.js' }), ' and open this page through a web server.'));
+});
+</script>
+</body>
+</html>
