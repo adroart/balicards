@@ -27,4 +27,4 @@ To preview it on your own computer: `node scripts/build.js` then open `website/i
 
 ## How to contribute
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md). The short version: add a card idea by copying `cards/_TEMPLATE.md`, or ask your AI assistant to do it for you. Assistants should read [CLAUDE.md](CLAUDE.md) first.
+New here? Begin with [START-HERE.md](START-HERE.md). Then read [CONTRIBUTING.md](CONTRIBUTING.md). The short version: add a card idea by copying `cards/_TEMPLATE.md`, or ask your AI assistant to do it for you. Assistants should read [CLAUDE.md](CLAUDE.md) first.
