@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Traditional%20balinese%20hindu%20offerings%20to%20gods.%20Bali%20island%2C%20Indonesia.%20(47939085856).jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Traditional_balinese_hindu_offerings_to_gods._Bali_island%2C_Indonesia._(47939085856).jpg
 advisor_review: pending
 ---
 

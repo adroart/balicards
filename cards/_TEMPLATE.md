@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Your name
 artist:
 image:
+placeholder_image:
+placeholder_credit:
 advisor_review: pending
 ---
 

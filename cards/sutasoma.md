@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Kakawin%20Sutasoma%20of%20Mpu%20Tantular%2014th%20century%20manuscript%20of%20Indonesia.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Kakawin_Sutasoma_of_Mpu_Tantular_14th_century_manuscript_of_Indonesia.jpg
 advisor_review: pending
 ---
 

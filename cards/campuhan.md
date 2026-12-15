@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Ubud%20(49818456887).jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Ubud_(49818456887).jpg
 advisor_review: pending
 ---
 

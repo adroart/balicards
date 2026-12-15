@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Satua%20Calonarang%20performance%20by%20AyuBulan%20Legong%20Dance%20Group%2C%20International%20Conference%20on%20Feminism%2C%202016-09-24%2002.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Satua_Calonarang_performance_by_AyuBulan_Legong_Dance_Group%2C_International_Conference_on_Feminism%2C_2016-09-24_02.jpg
 advisor_review: pending
 ---
 

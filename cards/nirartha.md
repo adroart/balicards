@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Dang%20Hyang%20Nirartha%20Statue%20Uluwatu.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Dang_Hyang_Nirartha_Statue_Uluwatu.jpg
 advisor_review: pending
 ---
 

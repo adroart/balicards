@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Seed list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Penjor%20at%20Besakih.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Penjor_at_Besakih.jpg
 advisor_review: pending
 ---
 

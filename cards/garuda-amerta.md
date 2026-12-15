@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Garuda%20by%20Hyougushi%20in%20Delhi.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Garuda_by_Hyougushi_in_Delhi.jpg
 advisor_review: pending
 ---
 

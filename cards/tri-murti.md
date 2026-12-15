@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/UgrataraTemple2.jpeg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:UgrataraTemple2.jpeg
 advisor_review: pending
 ---
 

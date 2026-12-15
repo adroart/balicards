@@ -72,6 +72,10 @@ Record each one in `company/decisions.md` with the date and who agreed.
 
 One rule ties these together: **nothing important lives only inside a chat.** There is no team Claude account, so each person's Claude reads and writes this repository, and that is how the work stays shared.
 
+## How we work day to day
+
+Drawing the cards, gathering sources, adding wisdom, voting, artists and workstreams: see [docs/workflow.md](docs/workflow.md) (proposal, waiting for approval).
+
 ## How a card travels
 
 ```

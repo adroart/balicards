@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Tri%20Angga.png?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Tri_Angga.png
 advisor_review: pending
 ---
 

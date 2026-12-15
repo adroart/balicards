@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Seed list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Sanur%20Beach.JPG?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Sanur_Beach.JPG
 advisor_review: pending
 ---
 

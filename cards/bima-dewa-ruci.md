@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Wayang%20kulit%20Gathutkaca%20%26%20Bima.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Wayang_kulit_Gathutkaca_%26_Bima.jpg
 advisor_review: pending
 ---
 
