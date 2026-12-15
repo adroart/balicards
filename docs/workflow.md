@@ -1,98 +1,60 @@
 # How we work the deck
 
-**Status: proposal, waiting for the team's approval.** Nothing below marked "to build" exists yet.
+**Status: proposal, waiting for the team's approval.** Anything marked "to build" does not exist yet.
 
-This page turns [PLAN.md](../PLAN.md) into day to day practice. It answers, for each activity: where it happens, who does it, and what tool or hub feature it needs. It follows the same rule as everything else here: the repository, the hub and the Drive folder are shared by everyone, and each person's own Claude does the work in them. Nothing important lives only inside one person's chat.
+We are two or three people building the cards together and then keeping the best of them (up to 64). The hub is our shared workspace: it shows every card, how far each one is built, what each of us wants to keep, and what is still missing. The writing itself lives in this repository, and heavy files live in Drive. Each of us works through our own Claude, so nothing important stays inside one person's chat.
 
-## The six activities at a glance
+## The loop
 
-| Activity | Where it happens | Who | What it needs |
-| --- | --- | --- | --- |
-| 1. Draw the cards | Hub, new **Draw** page | Everyone, any time | Draw page (to build) |
-| 2. Gather wisdom (sources) | Drive `sources/` folder, indexed in `sources/sources.csv` | Anyone drops; a lead's Claude indexes | Drive folders and an index sheet (to build) |
-| 3. Add wisdom to cards | Card files in `cards/` | A lead and their Claude, one theme at a time | Shared prompts in `docs/prompts.md` (to build) |
-| 4. Select the final 64 | Hub, new **Vote** page, saved to `plan/votes.csv` | The leads vote; advisors see the shortlist | Vote page and a small GitHub Action (to build) |
-| 5. Brainstorm and pair artists | `artists/` files, Drive `artists/` for portfolios | Artist lead, anyone can suggest | Artists board on the hub (improve) |
-| 6. Build each workstream | Each workstream's folder plus `plan/tasks.csv` | The workstream's lead | A one page playbook per folder (to write) |
+Work on the deck is one loop, repeated theme by theme:
 
-## 1. Draw the cards
+1. **Gather.** Drop source documents for a theme in Drive.
+2. **Build.** Fill in cards from those sources: the teaching first, then the energy.
+3. **Pick.** Each of us marks the cards we want to keep.
+4. **See.** The hub shows what is built, what is picked and what is missing.
 
-The point: feel the deck as a reader would, long before it is printed. Drawing shows which cards sing and which fall flat, and that feeds the vote.
+## 1. Gather: dropping documents
 
-- **Where:** a Draw page on the hub. Shuffle, draw one card or a three card spread, then flip to see the image, essence, guidance and the teaching.
-- **Filters:** draw from all 150, from the shortlist only, or from one theme.
-- **Feedback:** a "note on this card" button opens a short pre-filled GitHub issue, or copies a line to paste to a lead. Notes land in the card's "Open questions" or a vote.
-- **Who:** everyone, including friends and artists. It is read only, so nothing can break.
+- **Where:** Drive folder `sources/`, one subfolder per theme (`water/`, `calendar/`, and so on, matching `cards/_THEMES.md`), plus `people/` for notes from talks with priests, elders and artists.
+- **Index:** `sources/sources.csv` in the repo, one row per document: `title, theme, cards, drive_link, given_by, can_quote, notes`. `can_quote` is `yes`, `paraphrase` or `no`, so private or restricted knowledge never reaches print.
+- **How:** drop the file, then tell your Claude "index the new files in sources/water". We cite and paraphrase sources. We never paste whole books into the repo.
 
-## 2. Gather wisdom: dropping source documents
+## 2. Build: adding wisdom to a card
 
-The deck is only as true as its sources. Sources are often books, PDFs, photos of lontar transcriptions, interview notes or voice memos, so they live in Drive, not in the repository.
+A card is built when its sections are filled from real sources, not from the AI drafts it started as.
 
-- **Where the files go:** a new Drive folder `sources/` with one subfolder per theme (`nawa-sanga/`, `water/`, `calendar/` and so on, matching `cards/_THEMES.md`), plus `people/` for notes from talks with priests, elders and artists.
-- **The index:** `sources/sources.csv` in the repository, one row per document: `title, theme, cards, kind, drive_link, given_by, can_quote, notes`. `can_quote` is `yes`, `paraphrase` or `no` (restricted or private knowledge stays out of print).
-- **Who:** anyone drops files. Once a week a lead's Claude lists new files in the Drive folder and adds index rows.
-- **Copyright and respect:** we do not copy whole books into the repository. Cards cite and paraphrase. Anything that seems restricted is flagged for the advisors, as `CLAUDE.md` already requires.
+- **Who:** we split the 12 themes between us, about four each. You own your themes; anyone can still add to any card.
+- **How:** ask your Claude to run the build prompt in `docs/prompts.md` (to write) on one theme. It reads that theme's sources, adds cited facts under "Cultural notes and sources", lists doubts under "Open questions", and then reworks Meaning, Essence and Guidance so the energy grows out of the teaching.
+- **Small edits:** each card on the hub gets an "Edit this card" button (to build) that opens the file on GitHub, so a quick fix needs no Claude at all.
+- **Images and artist ideas:** sketches and reference photos go in Drive `cards/<card-slug>/`. Artist ideas go in `artists/` as `prospect` files, with the themes they would suit.
+- Cards stay `advisor_review: pending` until a Balinese advisor has read them.
 
-## 3. Add wisdom to the cards
+## 3. Pick: choosing what we keep
 
-"The energy grows out of the teaching", so wisdom goes in from the teaching side first.
+With two or three people, there is no need for a voting system. We use `plan/votes.csv` as a simple picks sheet:
 
-1. A lead picks one theme (12 themes, so about 12 to 13 cards per pass).
-2. They ask their Claude to run the **wisdom pass** prompt from `docs/prompts.md`: read the theme's sources, then for each card add cited facts under "Cultural notes and sources", list doubts under "Open questions", and only then refine Meaning, Essence and Guidance.
-3. Every change goes through a pull request named after the theme, for example "Wisdom pass: Water". Another lead skims it.
-4. Cards stay `advisor_review: pending`. Only advisors make a card true.
+- One row per person per card: `votes` is `2` (must keep), `1` (maybe) or `0` (drop).
+- **How:** tell your Claude, for example, "my picks for Water: keep tirta-empul and subak, maybe danau, drop the rest".
+- **When we agree:** a card two of us mark `2` moves to `shortlisted`. Cards nobody wants move to `parked` with a short note, never deleted.
+- **The final list** (up to 64) is agreed on a call and written in `company/decisions.md`. The advisors see the list before we write the final text.
 
-Order: first a light pass on all 150 (so the vote is based on real content), then a deep pass only on the shortlist.
+## 4. See: the hub as our workspace
 
-## 4. Select the ones we want (150 to 64)
+What the hub adds (to build), in order:
 
-The three rounds in [shortlisting.md](shortlisting.md) stay as they are. What changes is the tool.
+1. **Card workspace.** Opening a card shows all its sections, how built it is (which sections are filled, how many sources), each person's pick, linked Drive sources, and the "Edit this card" button.
+2. **Board filters.** Filter by theme, by person's pick, and by "needs building". A counter shows how many cards are picked out of 64, with a theme balance bar (every theme present, none over about a quarter, all nine Nawa Sanga directions together).
+3. **Sources tab.** The `sources.csv` index, grouped by theme.
+4. **Artists tab.** Prospects and who suits which theme.
 
-- **Vote page on the hub:** type your name, spread 30 votes (at most 2 per card) on the card board, press Submit. Submit opens a pre-filled GitHub issue; a small GitHub Action copies the votes into `plan/votes.csv` and closes the issue. The hub then shows live tallies.
-- **Without a GitHub account:** the same page has "Copy my votes", which produces a short text block a lead pastes into their Claude.
-- **Balance check:** the hub shows the shortlist by theme, light and shadow, and whether all nine Nawa Sanga cards are in, so Round 2 is a glance, not a spreadsheet.
-- **Advisors:** see the shortlist as a printable page from the hub (one page per theme). A lead records their comments in the card files.
-- **Final call:** the leads agree the list on a call. A lead's Claude sets the chosen cards to `writing` and the rest to `parked` with a note, in one pull request.
+All of these only read the repo. Every change is still made in the files, by us or our Claude.
 
-## 5. Brainstorm and pair artists
-
-- **Longlist:** one file per artist in `artists/` with status `prospect`. Anyone suggests through the existing "Suggest an artist" issue form, or by telling a lead.
-- **Portfolios:** sample images go in Drive `artists/<artist-slug>/`, linked from the artist file. No artwork is shown publicly without `consent_to_feature: yes`.
-- **Research help:** a lead's Claude can draft prospect files from public sources (galleries, Ubud and Batuan painting traditions, Instagram), always marked as unverified until someone talks to the artist.
-- **Pairing:** each artist file lists the themes or cards they fit. The hub's Artists board groups them by status (prospect, contacted, confirmed) and shows which themes still have no artist.
-- **Decision needed early:** one artist or many, and theme or single cards (PLAN.md decision 4).
-
-## 6. Build out each workstream
-
-Every workstream folder gets a one page `README.md` playbook with the same four parts: the goal, the decisions it owns, the next three tasks, and the prompt to give your Claude to work on it. Tasks stay in `plan/tasks.csv` with an owner, so the hub's Plan tab shows progress per workstream. A workstream with no lead is listed as such on the hub, which makes the gap visible.
-
-## Who does what
-
-| Role | Who | Does |
-| --- | --- | --- |
-| Leads | To name (Adrian plus others) | Vote, decide, run wisdom passes, lead a workstream |
-| Cultural advisors | 2 to 3, to name | Check shortlist and card text, approve cards |
-| Contributors | Artists, friends, elders | Draw cards, drop sources, suggest cards and artists |
-| Each person's Claude | One per lead | Index sources, draft and refine cards, tidy sheets, weekly summary |
-
-## The sequence (fits PLAN.md phases 1 and 2)
+## Rough timing
 
 | When | What |
 | --- | --- |
-| 15 to 21 Dec 2026 | Team approves this page. Build the Draw page and the `sources/` index. Create the Drive `sources/` folders. |
-| 22 Dec to 4 Jan | Everyone draws the deck and drops sources. Artist longlist grows to 15+. Leads and advisors named. |
-| 5 to 16 Jan 2027 | Light wisdom pass on all 150 (one theme per lead). Build the Vote page. Workstream playbooks written. |
-| 19 to 30 Jan | Round 1 vote. About 80 cards move to `shortlisted`. |
-| 2 to 13 Feb | Round 2 balance check. Advisors see the shortlist. Deep wisdom pass on the shortlist. |
-| 16 to 27 Feb | Round 3 final call. List locked (up to 64). Artists paired to themes or cards. |
-| From 1 Mar | Phase 3: full writing, painting and advisor review, as in PLAN.md. |
-
-## Hub features to build, in order
-
-1. **Draw page** (static, small). Needs nothing new from anyone.
-2. **Sources index** (`sources/sources.csv`, a Sources tab, and source links on each card).
-3. **Vote page** plus the GitHub Action that writes `plan/votes.csv`, with tallies and the balance check.
-4. **Artists board** improvements (by status, themes without an artist).
-5. **Printable advisor pages** (one per theme).
-
-Each is a separate pull request, so the team can stop or change course after any one.
+| Now to 21 Dec 2026 | Agree this page. Split the themes. Build hub items 1 and 2. Create the Drive `sources/` folders. |
+| 22 Dec to 31 Jan 2027 | Gather and build, theme by theme. Pick as we go. Name the advisors. Grow the artist list. |
+| 1 to 20 Feb | Agree the shortlist. Advisors read it. Fill the gaps the balance bar shows. |
+| By 27 Feb | Final list locked (up to 64). Artists paired to themes. |
+| From 1 Mar | Full writing, painting and advisor review, as in PLAN.md. |
