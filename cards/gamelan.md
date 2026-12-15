@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Seed list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Gamelan%20Player%201.JPG?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Gamelan_Player_1.JPG
 advisor_review: pending
 ---
 

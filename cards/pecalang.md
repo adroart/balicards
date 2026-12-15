@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Pecalang%20Desa%20Adat%20Jatiluwih.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Pecalang_Desa_Adat_Jatiluwih.jpg
 advisor_review: pending
 ---
 

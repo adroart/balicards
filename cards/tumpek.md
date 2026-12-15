@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Seed list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/HINDU%20RELIGIOUS%20RITUAL%20BALI%20INDONESIA%2014.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:HINDU_RELIGIOUS_RITUAL_BALI_INDONESIA_14.jpg
 advisor_review: pending
 ---
 

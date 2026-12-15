@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Raja%20Ravi%20Varma%2C%20Markandeya.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma%2C_Markandeya.jpg
 advisor_review: pending
 ---
 

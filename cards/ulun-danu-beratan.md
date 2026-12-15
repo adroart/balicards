@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Pura%20Ulundanu%20Bedugul%20di%20pagi%20hari.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Pura_Ulundanu_Bedugul_di_pagi_hari.jpg
 advisor_review: pending
 ---
 

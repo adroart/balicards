@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Geringsingi%20texttile%20in%20use.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Geringsingi_texttile_in_use.jpg
 advisor_review: pending
 ---
 

@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Bali%20Myna%200A2A9443.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Bali_Myna_0A2A9443.jpg
 advisor_review: pending
 ---
 

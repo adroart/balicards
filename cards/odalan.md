@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Seed list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Odalan%20procession.JPG?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Odalan_procession.JPG
 advisor_review: pending
 ---
 

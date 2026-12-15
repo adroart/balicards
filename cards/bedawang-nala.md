@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Bedawang%20Nala%20(I%20Ketut%20Ged%C3%A9).jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Bedawang_Nala_(I_Ketut_Ged%C3%A9).jpg
 advisor_review: pending
 ---
 

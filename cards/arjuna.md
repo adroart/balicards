@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Arjuna%20statue.JPG?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Arjuna_statue.JPG
 advisor_review: pending
 ---
 

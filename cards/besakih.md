@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Besakih%20Bali%20Indonesia%20Pura-Besakih-02.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Besakih_Bali_Indonesia_Pura-Besakih-02.jpg
 advisor_review: pending
 ---
 

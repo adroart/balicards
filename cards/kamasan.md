@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/The%20Death%20of%20Abhimanyu.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:The_Death_of_Abhimanyu.jpg
 advisor_review: pending
 ---
 

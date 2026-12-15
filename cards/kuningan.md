@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Seed list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Kuningan1.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Kuningan1.jpg
 advisor_review: pending
 ---
 

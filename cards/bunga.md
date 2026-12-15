@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Plumeria%20rubra-4.JPG?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Plumeria_rubra-4.JPG
 advisor_review: pending
 ---
 

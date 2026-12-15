@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Seed list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Topeng%20Bali.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Topeng_Bali.jpg
 advisor_review: pending
 ---
 

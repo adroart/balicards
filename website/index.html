@@ -45,6 +45,7 @@ h2.group { font-size: 20px; margin: 28px 0 4px; }
 .art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .art .glyph { font: 600 44px Georgia, serif; text-shadow: 0 2px 10px rgba(0,0,0,.25); }
 .art .ring { position: absolute; inset: 9px; border: 1px solid rgba(255,255,255,.45); border-radius: 6px; }
+.art .phimg { background: rgba(0,0,0,.55); padding: 2px 7px; border-radius: 3px; opacity: 1; color: #fff; }
 .art .ph { position: absolute; bottom: 14px; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; opacity: .8; }
 .card .body { padding: 10px 12px 12px; }
 .card .name { font: 600 15px/1.25 Georgia, serif; }
@@ -97,6 +98,7 @@ dialog::backdrop { background: rgba(20,12,6,.55); }
 .checks { list-style: none; padding: 0; margin: 4px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .btn { display: inline-block; background: var(--accent); color: var(--accent-ink); border-radius: 999px; padding: 7px 14px; font-size: 14px; font-weight: 600; text-decoration: none; }
 .btn.ghost { background: none; color: var(--ink); border: 1px solid var(--line); }
+.dlg img.hero { display: block; width: 140px; aspect-ratio: 5 / 7; object-fit: cover; border-radius: 8px; float: right; margin: 44px 0 10px 16px; }
 .dlg .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
 .dlg ul.src { margin: 0; padding-left: 18px; font-size: 14px; }
 footer { max-width: 1180px; margin: 0 auto; padding: 0 16px 40px; color: var(--muted); font-size: 13px; }
@@ -106,7 +108,7 @@ footer { max-width: 1180px; margin: 0 auto; padding: 0 16px 40px; color: var(--m
 <header class="top">
   <div class="eyebrow">Working hub</div>
   <h1>Bali Cards</h1>
-  <p class="lede">An oracle deck rooted in Bali, made with Balinese artists. This page shows where everything stands. It updates itself whenever the shared repository changes.</p>
+  <p class="lede">Our shared workspace for building the deck and choosing the cards we keep. Click any card to see how far it is built, who picked it and its sources, and to edit it. The bar shows the deck so far out of 64, by theme. Picks live in <code>plan/votes.csv</code> and sources in <code>sources/sources.csv</code>; see <a href="https://github.com/adroart/balicards/blob/main/docs/workflow.md" target="_blank" rel="noopener">how we work</a>.</p>
   <nav role="tablist" id="tabs"></nav>
 </header>
 <main>
@@ -184,10 +186,11 @@ function tabs() {
 
 function cardTile(c) {
   const [c1, c2] = THEME_COLORS[c.theme] || ['#555', '#999'];
-  const img = safeUrl(c.image);
+  const img = safeUrl(c.image) || safeUrl(c.placeholder_image);
+  const isPh = !safeUrl(c.image) && !!img;
   const art = el('div', { class: 'art', style: `--c1:${c1};--c2:${c2}` },
     el('div', { class: 'ring' }), el('div', { class: 'glyph', text: (c.name || '?').trim()[0] }),
-    img ? el('img', { src: img, alt: '', loading: 'lazy', onerror: e => e.target.remove() }) : el('div', { class: 'ph', text: 'Placeholder' }));
+    img ? [el('img', { src: img, alt: '', loading: 'lazy', referrerpolicy: 'no-referrer', onerror: e => e.target.remove() }), isPh && el('div', { class: 'ph phimg', text: 'Placeholder image' })] : el('div', { class: 'ph', text: 'Placeholder' }));
   return el('button', { class: 'card', onclick: () => openCard(c) }, art,
     el('div', { class: 'body' }, el('div', { class: 'name', text: c.name }),
       el('div', { class: 'meta' }, meter(c), nice(c.theme) + (c.artist ? ' · ' + c.artist : '')), pickLine(c)));
@@ -198,6 +201,7 @@ function openCard(c) {
   const dlg = document.getElementById('dlg');
   body.replaceChildren(...[
     el('button', { class: 'close', 'aria-label': 'Close', onclick: () => dlg.close(), text: '✕' }),
+    (safeUrl(c.image) || safeUrl(c.placeholder_image)) && el('img', { class: 'hero', src: safeUrl(c.image) || safeUrl(c.placeholder_image), alt: '', referrerpolicy: 'no-referrer', onerror: e => e.target.remove() }),
     el('div', { class: 'eyebrow', text: nice(c.theme) }),
     el('h2', { text: c.name }),
     el('div', { class: 'pills' },
@@ -205,6 +209,8 @@ function openCard(c) {
       el('span', { class: 'pill' + (c.advisor_review === 'approved' ? ' ok' : ''), text: 'Advisor review: ' + (c.advisor_review || 'pending') }),
       el('span', { class: 'pill', text: 'Artist: ' + (c.artist || 'not chosen') }),
       c.proposed_by && el('span', { class: 'pill', text: 'Proposed by: ' + c.proposed_by })),
+    !safeUrl(c.image) && safeUrl(c.placeholder_image) && el('p', { class: 'file' }, 'Temporary placeholder image, internal use only. Source: ',
+      safeUrl(c.placeholder_credit) ? el('a', { href: c.placeholder_credit, target: '_blank', rel: 'noopener', text: 'Wikimedia Commons (author and licence on that page)' }) : 'Wikimedia Commons'),
     el('h3', { text: `How built: ${c.built.length} of ${DATA.buildParts.length}` }),
     el('ul', { class: 'checks' }, DATA.buildParts.map(p => el('li', { class: 'pill' + (c.built.includes(p) ? ' ok' : ''), text: (c.built.includes(p) ? '✓ ' : '○ ') + p })),
       el('li', { class: 'pill' + (safeUrl(c.image) ? ' ok' : ''), text: (safeUrl(c.image) ? '✓ ' : '○ ') + 'Image' })),
@@ -220,7 +226,7 @@ function openCard(c) {
     el('div', { class: 'actions' },
       el('a', { class: 'btn', href: editUrl('cards', c.id), target: '_blank', rel: 'noopener', text: 'Edit this card' }),
       el('a', { class: 'btn ghost', href: `https://github.com/${DATA.repo}/blob/main/cards/${c.id}.md`, target: '_blank', rel: 'noopener', text: 'View file' })),
-    el('div', { class: 'file', text: 'Editing on GitHub needs a GitHub account with access. Or ask your Claude to change cards/' + c.id + '.md.' })].flat(Infinity));
+    el('div', { class: 'file', text: 'Editing on GitHub needs a GitHub account with access. Or ask your Claude to change cards/' + c.id + '.md.' })].flat(Infinity).filter(x => x !== false && x != null));
   dlg.showModal();
 }
 

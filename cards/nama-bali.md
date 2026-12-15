@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Balinese%20couple%20in%20traditional%20drees.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Balinese_couple_in_traditional_drees.jpg
 advisor_review: pending
 ---
 
