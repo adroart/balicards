@@ -9,6 +9,12 @@ You are helping a small team create a Bali oracle card deck. Several people, eac
 - Keep file formats exactly as they are. The website is generated from them by `scripts/build.js`. After changing data, run `node scripts/build.js` and confirm it reports no errors.
 - Do not put images, PDFs or other large files in the repository. They go in Google Drive, and the file here holds the link.
 
+## The live workspace
+
+The team works on cards together in the live workspace: https://claude.ai/artifact/3BUjs4XxpZRdMuawopdd1D . That is where people remove cards, mark the ones that land, add their own, upload pictures and comment. When the workspace and the files here differ, the workspace is the latest word; sync it into this repository rather than the other way round.
+
+- **Never add back a removed card.** Before proposing or adding any card idea, check `cards/_REMOVED.md`. If the idea is there under any name or spelling, do not add it.
+
 ## Cards
 
 - Read `docs/content-direction.md` before proposing or writing any card. It sets the purpose, the two layers of every card (the energy and the teaching), the readers, tone and themes.
