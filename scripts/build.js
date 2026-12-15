@@ -78,9 +78,40 @@ for (const c of cards) {
   if (c.status === 'final' && c.advisor_review !== 'approved') errors.push(`cards/${c.id}.md: a final card needs advisor_review: approved`);
 }
 
+// How far each card is built: which writing sections hold real text, not the template or "To be written."
+const PLACEHOLDER = /^(to be written\.?|none yet\.?|one sentence that captures the card\.?|what this is in balinese life and tradition\..*|the reflection or message when this card is drawn\..*|where this knowledge comes from:.*)$/i;
+const BUILD_PARTS = ['Essence', 'Meaning', 'Guidance', 'Cultural notes and sources'];
+for (const c of cards) {
+  c.built = BUILD_PARTS.filter(t => { const sec = c.sections.find(x => x.title === t); return sec && sec.text && !PLACEHOLDER.test(sec.text.trim()); });
+}
+
+// Picks: plan/votes.csv, one row per person per card. votes 2 = keep, 1 = maybe, 0 = drop. The latest row wins.
+const cardIds = new Set(cards.map(c => c.id));
+const picks = {};
+parseCsv('plan/votes.csv').forEach((v, n) => {
+  if (!cardIds.has(v.card)) errors.push(`plan/votes.csv: row ${n + 2} names card "${v.card}", which has no file in cards/`);
+  if (!['0', '1', '2'].includes(v.votes)) errors.push(`plan/votes.csv: row ${n + 2} has votes "${v.votes}", expected 2 (keep), 1 (maybe) or 0 (drop)`);
+  if (!v.voter) errors.push(`plan/votes.csv: row ${n + 2} has no voter`);
+  (picks[v.card] = picks[v.card] || {})[v.voter] = Number(v.votes);
+});
+for (const c of cards) c.picks = picks[c.id] || {};
+
+// Sources: sources/sources.csv indexes the documents kept in Drive.
+const CAN_QUOTE = ['yes', 'paraphrase', 'no'];
+const sources = fs.existsSync(path.join(root, 'sources/sources.csv')) ? parseCsv('sources/sources.csv') : [];
+sources.forEach((s, n) => {
+  s.cards = (s.cards || '').split(/[\s;]+/).filter(Boolean);
+  if (s.theme && !themeIds.has(s.theme)) errors.push(`sources/sources.csv: row ${n + 2} has theme "${s.theme}", which is not listed in cards/_THEMES.md`);
+  if (s.can_quote && !CAN_QUOTE.includes(s.can_quote)) errors.push(`sources/sources.csv: row ${n + 2} has can_quote "${s.can_quote}", expected ${CAN_QUOTE.join(', ')}`);
+  for (const id of s.cards) if (!cardIds.has(id)) errors.push(`sources/sources.csv: row ${n + 2} names card "${id}", which has no file in cards/`);
+});
+
 const data = {
   built: new Date().toISOString(),
+  repo: process.env.GITHUB_REPOSITORY || 'adroart/balicards',
   targetCards: 64,
+  buildParts: BUILD_PARTS,
+  sources,
   themes,
   cards,
   artists: readFolder('artists'),
@@ -94,4 +125,4 @@ if (errors.length) {
   process.exit(1);
 }
 fs.writeFileSync(path.join(root, 'website/data.json'), JSON.stringify(data));
-console.log(`OK: ${cards.length} cards, ${data.artists.length} artists, ${data.tasks.length} tasks, ${data.stores.length} stores, ${data.budget.length} budget lines.`);
+console.log(`OK: ${cards.length} cards, ${Object.keys(picks).length} cards picked, ${sources.length} sources, ${data.artists.length} artists, ${data.tasks.length} tasks, ${data.stores.length} stores, ${data.budget.length} budget lines.`);

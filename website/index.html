@@ -79,6 +79,26 @@ dialog::backdrop { background: rgba(20,12,6,.55); }
 .dlg h3 { font-size: 13px; font-family: system-ui, sans-serif; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); margin: 18px 0 4px; }
 .dlg p { margin: 0 0 8px; white-space: pre-wrap; }
 .dlg .file { margin-top: 18px; font-size: 13px; color: var(--muted); }
+/* workspace */
+.meter { display: inline-flex; gap: 3px; vertical-align: middle; margin-right: 6px; }
+.meter i { width: 7px; height: 7px; border-radius: 50%; background: var(--line); }
+.meter i.on { background: var(--done); }
+.pk { font-size: 12px; margin-top: 4px; color: var(--muted); }
+.pk b { color: var(--accent); font-weight: 600; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; margin-bottom: 18px; }
+.panel h3 { font-size: 18px; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.panel h3 small { font: 400 13px system-ui, sans-serif; color: var(--muted); }
+.balance { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 6px 18px; margin-top: 12px; font-size: 13px; }
+.balance .row { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; }
+.balance .track { grid-column: 1 / -1; height: 5px; background: var(--line); border-radius: 3px; overflow: hidden; }
+.balance .track div { height: 100%; background: var(--done); }
+.balance .warn { color: var(--accent); }
+.balance .warn .track div { background: var(--accent); }
+.checks { list-style: none; padding: 0; margin: 4px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.btn { display: inline-block; background: var(--accent); color: var(--accent-ink); border-radius: 999px; padding: 7px 14px; font-size: 14px; font-weight: 600; text-decoration: none; }
+.btn.ghost { background: none; color: var(--ink); border: 1px solid var(--line); }
+.dlg .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.dlg ul.src { margin: 0; padding-left: 18px; font-size: 14px; }
 footer { max-width: 1180px; margin: 0 auto; padding: 0 16px 40px; color: var(--muted); font-size: 13px; }
 </style>
 </head>
@@ -91,6 +111,7 @@ footer { max-width: 1180px; margin: 0 auto; padding: 0 16px 40px; color: var(--m
 </header>
 <main>
   <section id="cards"></section>
+  <section id="sources" hidden></section>
   <section id="artists" hidden></section>
   <section id="plan" hidden></section>
   <section id="stores" hidden></section>
@@ -119,15 +140,36 @@ const el = (tag, props = {}, ...kids) => {
     if (k === 'class') n.className = v; else if (k === 'text') n.textContent = v;
     else if (k.startsWith('on')) n.addEventListener(k.slice(2), v); else if (v !== false && v != null) n.setAttribute(k, v);
   }
-  for (const k of kids.flat()) if (k != null && k !== false) n.append(k);
+  for (const k of kids.flat(Infinity)) if (k != null && k !== false) n.append(k);
   return n;
 };
 const nice = s => (s || '').replace(/-/g, ' ').replace(/^./, c => c.toUpperCase());
 const safeUrl = u => /^https:\/\//i.test(u || '') ? u : null;
-let DATA, statusFilter = 'all', themeFilter = 'all', query = '';
+let DATA, statusFilter = 'all', themeFilter = 'all', pickFilter = 'all', buildFilter = 'all', query = '';
+const PICK_WORD = { 2: 'keep', 1: 'maybe', 0: 'drop' };
+const IN_PROGRESS = ['shortlisted', 'writing', 'review', 'final'];
+let VOTERS = [];
+function pickState(c) {
+  const v = Object.values(c.picks || {}), keeps = v.filter(x => x === 2).length;
+  if (keeps && keeps >= Math.min(2, VOTERS.length)) return 'agreed';
+  if (keeps) return 'keep';
+  if (v.includes(1)) return 'maybe';
+  if (v.length) return 'dropped';
+  return 'unpicked';
+}
+const inDeck = c => IN_PROGRESS.includes(c.status) || pickState(c) === 'agreed';
+const fullyBuilt = c => c.built.length === DATA.buildParts.length;
+const editUrl = (dir, id) => `https://github.com/${DATA.repo}/edit/main/${dir}/${id}.md`;
+const meter = c => el('span', { class: 'meter', title: `Built: ${c.built.length} of ${DATA.buildParts.length} (${DATA.buildParts.join(', ')})` },
+  DATA.buildParts.map(p => el('i', { class: c.built.includes(p) ? 'on' : '' })));
+function pickLine(c) {
+  const e = Object.entries(c.picks || {});
+  if (!e.length) return null;
+  return el('div', { class: 'pk' }, e.map(([who, v], i) => [i ? ' · ' : '', who + ' ', el('b', { text: PICK_WORD[v] })]));
+}
 
 function tabs() {
-  const defs = [['cards', 'Cards', DATA.cards.length], ['artists', 'Artists', DATA.artists.length], ['plan', 'Plan', null], ['stores', 'Stores', DATA.stores.length], ['budget', 'Budget', null]];
+  const defs = [['cards', 'Cards', DATA.cards.length], ['sources', 'Sources', DATA.sources.length], ['artists', 'Artists', DATA.artists.length], ['plan', 'Plan', null], ['stores', 'Stores', DATA.stores.length], ['budget', 'Budget', null]];
   const nav = document.getElementById('tabs');
   const show = id => {
     for (const [d] of defs) document.getElementById(d).hidden = d !== id;
@@ -148,13 +190,13 @@ function cardTile(c) {
     img ? el('img', { src: img, alt: '', loading: 'lazy', onerror: e => e.target.remove() }) : el('div', { class: 'ph', text: 'Placeholder' }));
   return el('button', { class: 'card', onclick: () => openCard(c) }, art,
     el('div', { class: 'body' }, el('div', { class: 'name', text: c.name }),
-      el('div', { class: 'meta', text: nice(c.theme) + (c.artist ? ' · ' + c.artist : '') })));
+      el('div', { class: 'meta' }, meter(c), nice(c.theme) + (c.artist ? ' · ' + c.artist : '')), pickLine(c)));
 }
 
 function openCard(c) {
   const body = document.getElementById('dlgbody');
   const dlg = document.getElementById('dlg');
-  body.replaceChildren(
+  body.replaceChildren(...[
     el('button', { class: 'close', 'aria-label': 'Close', onclick: () => dlg.close(), text: '✕' }),
     el('div', { class: 'eyebrow', text: nice(c.theme) }),
     el('h2', { text: c.name }),
@@ -163,8 +205,22 @@ function openCard(c) {
       el('span', { class: 'pill' + (c.advisor_review === 'approved' ? ' ok' : ''), text: 'Advisor review: ' + (c.advisor_review || 'pending') }),
       el('span', { class: 'pill', text: 'Artist: ' + (c.artist || 'not chosen') }),
       c.proposed_by && el('span', { class: 'pill', text: 'Proposed by: ' + c.proposed_by })),
+    el('h3', { text: `How built: ${c.built.length} of ${DATA.buildParts.length}` }),
+    el('ul', { class: 'checks' }, DATA.buildParts.map(p => el('li', { class: 'pill' + (c.built.includes(p) ? ' ok' : ''), text: (c.built.includes(p) ? '✓ ' : '○ ') + p })),
+      el('li', { class: 'pill' + (safeUrl(c.image) ? ' ok' : ''), text: (safeUrl(c.image) ? '✓ ' : '○ ') + 'Image' })),
+    el('h3', { text: 'Picks' }),
+    Object.keys(c.picks).length ? el('p', {}, Object.entries(c.picks).map(([who, v], i) => [i ? ' · ' : '', who + ': ', el('b', { text: PICK_WORD[v] })]))
+      : el('p', { class: 'groupnote', text: 'Nobody has picked this card yet. Picks are kept in plan/votes.csv.' }),
+    (() => { const src = DATA.sources.filter(x => x.cards.includes(c.id));
+      return [el('h3', { text: `Linked sources (${src.length})` }),
+        src.length ? el('ul', { class: 'src' }, src.map(x => el('li', {}, safeUrl(x.drive_link) ? el('a', { href: x.drive_link, target: '_blank', rel: 'noopener', text: x.title }) : x.title,
+          x.can_quote && x.can_quote !== 'yes' ? ' (' + (x.can_quote === 'no' ? 'do not quote' : 'paraphrase only') + ')' : '')))
+        : el('p', { class: 'groupnote', text: 'No sources linked yet. Add rows to sources/sources.csv naming this card.' })]; })(),
     c.sections.filter(s => s.text).map(s => [el('h3', { text: s.title }), el('p', { text: s.text })]),
-    el('div', { class: 'file', text: 'To edit, change the file cards/' + c.id + '.md in the repository.' }));
+    el('div', { class: 'actions' },
+      el('a', { class: 'btn', href: editUrl('cards', c.id), target: '_blank', rel: 'noopener', text: 'Edit this card' }),
+      el('a', { class: 'btn ghost', href: `https://github.com/${DATA.repo}/blob/main/cards/${c.id}.md`, target: '_blank', rel: 'noopener', text: 'View file' })),
+    el('div', { class: 'file', text: 'Editing on GitHub needs a GitHub account with access. Or ask your Claude to change cards/' + c.id + '.md.' })].flat(Infinity));
   dlg.showModal();
 }
 
@@ -173,9 +229,21 @@ function renderCards() {
   const count = s => DATA.cards.filter(c => c.status === s).length;
   const inPlay = DATA.cards.filter(c => c.status !== 'parked').length;
   const stats = el('div', { class: 'stats' },
-    [[inPlay, 'ideas in play'], [count('shortlisted') + count('writing') + count('review'), 'shortlisted or in progress'],
-     [count('final') + ' / ' + DATA.targetCards, 'final cards'], [DATA.cards.filter(c => c.artist).length, 'paired with an artist']]
+    [[inPlay, 'ideas in play'], [DATA.cards.filter(fullyBuilt).length, 'fully built'],
+     [DATA.cards.filter(c => pickState(c) !== 'unpicked').length, 'picked by someone'], [count('final') + ' / ' + DATA.targetCards, 'final cards']]
       .map(([n, l]) => el('div', { class: 'stat' }, el('b', { text: n }), el('span', { text: l }))));
+  const deck = DATA.cards.filter(inDeck), quarter = Math.ceil(DATA.targetCards / 4);
+  const nawa = deck.filter(c => c.theme === 'nawa-sanga').length;
+  const panel = el('div', { class: 'panel' },
+    el('h3', {}, `The deck so far: ${deck.length} of ${DATA.targetCards}`,
+      el('small', { text: 'Cards that are shortlisted or further, or that ' + (VOTERS.length > 1 ? 'two of you' : 'you') + ' marked keep.' })),
+    el('div', { class: 'balance' }, DATA.themes.map(t => {
+      const n = deck.filter(c => c.theme === t.id).length;
+      const warn = deck.length && (n === 0 || n > quarter);
+      return el('div', { class: 'row' + (warn ? ' warn' : ''), title: n === 0 ? 'No card from this theme yet' : n > quarter ? 'More than a quarter of the deck' : '' },
+        el('span', { text: nice(t.id) }), el('span', { text: n }), el('div', { class: 'track' }, el('div', { style: `width:${Math.min(100, n / quarter * 100)}%` })));
+    })),
+    nawa > 0 && nawa < 9 ? el('p', { class: 'groupnote', style: 'margin:10px 0 0;color:var(--accent)', text: `Nawa Sanga has ${nawa} of 9 directions. If we include the directions, we include all nine.` }) : null);
   const chip = (label, n, on, fn) => el('button', { class: 'chip', 'aria-pressed': on, onclick: fn }, label, el('i', { text: n }));
   const fStatus = el('div', { class: 'filters' }, el('span', { class: 'label', text: 'Status' }),
     chip('All', DATA.cards.length, statusFilter === 'all', () => { statusFilter = 'all'; renderCards(); }),
@@ -183,27 +251,46 @@ function renderCards() {
   const fTheme = el('div', { class: 'filters' }, el('span', { class: 'label', text: 'Theme' }),
     chip('All', DATA.cards.length, themeFilter === 'all', () => { themeFilter = 'all'; renderCards(); }),
     DATA.themes.map(t => chip(nice(t.id), DATA.cards.filter(c => c.theme === t.id).length, themeFilter === t.id, () => { themeFilter = t.id; renderCards(); })));
+  const PICKS = [['agreed', 'Agreed keep'], ['keep', 'One keeps'], ['maybe', 'Maybe'], ['unpicked', 'Not picked yet'], ['dropped', 'Dropped']];
+  const fPick = el('div', { class: 'filters' }, el('span', { class: 'label', text: 'Picks' }),
+    chip('All', DATA.cards.length, pickFilter === 'all', () => { pickFilter = 'all'; renderCards(); }),
+    PICKS.map(([id, l]) => chip(l, DATA.cards.filter(c => pickState(c) === id).length, pickFilter === id, () => { pickFilter = id; renderCards(); })));
+  const fBuild = el('div', { class: 'filters' }, el('span', { class: 'label', text: 'Built' }),
+    chip('All', DATA.cards.length, buildFilter === 'all', () => { buildFilter = 'all'; renderCards(); }),
+    chip('Needs building', DATA.cards.filter(c => !fullyBuilt(c)).length, buildFilter === 'needs', () => { buildFilter = 'needs'; renderCards(); }),
+    chip('Fully built', DATA.cards.filter(fullyBuilt).length, buildFilter === 'built', () => { buildFilter = 'built'; renderCards(); }));
   const search = el('input', { type: 'search', placeholder: 'Search cards', 'aria-label': 'Search cards', value: query,
     oninput: e => { query = e.target.value; renderCards(); document.querySelector('#cards input').focus(); } });
   const q = query.trim().toLowerCase();
   const match = c => (statusFilter === 'all' || c.status === statusFilter) && (themeFilter === 'all' || c.theme === themeFilter) &&
+    (pickFilter === 'all' || pickState(c) === pickFilter) && (buildFilter === 'all' || (buildFilter === 'built') === fullyBuilt(c)) &&
     (!q || (c.name + ' ' + c.sections.map(s => s.text).join(' ')).toLowerCase().includes(q));
   const groups = STATUS.map(([id, label, note]) => {
     const list = DATA.cards.filter(c => c.status === id && match(c));
     return list.length ? [el('h2', { class: 'group', text: `${label} (${list.length})` }), el('p', { class: 'groupnote', text: note }), el('div', { class: 'grid' }, list.map(cardTile))] : [];
   }).flat();
-  root.replaceChildren(stats, search, fStatus, fTheme, ...(groups.length ? groups : [el('div', { class: 'empty', text: 'No cards match these filters.' })]));
+  root.replaceChildren(stats, panel, search, fStatus, fTheme, fPick, fBuild, ...(groups.length ? groups : [el('div', { class: 'empty', text: 'No cards match these filters.' })]));
   const s = root.querySelector('input'); s.setSelectionRange(query.length, query.length);
 }
 
 function renderArtists() {
   const root = document.getElementById('artists');
-  if (!DATA.artists.length) return root.replaceChildren(el('div', { class: 'empty' }, 'No artists yet. Add one by copying ', el('code', { text: 'artists/_TEMPLATE.md' }), ' in the repository.'));
-  root.replaceChildren(el('div', { class: 'grid', style: 'grid-template-columns:repeat(auto-fill,minmax(240px,1fr))' }, DATA.artists.map(a => {
+  const themesOf = a => { const txt = (a.sections.find(s => s.title === 'Cards') || { text: '' }).text.toLowerCase();
+    return DATA.themes.filter(t => txt.includes(t.id) || txt.includes(nice(t.id).toLowerCase()) || DATA.cards.some(c => c.artist === a.name && c.theme === t.id)).map(t => t.id); };
+  const covered = new Set(DATA.artists.filter(a => a.status !== 'declined').flatMap(themesOf));
+  const gaps = DATA.themes.filter(t => !covered.has(t.id));
+  const panel = el('div', { class: 'panel' }, el('h3', {}, 'Themes with no artist idea yet', el('small', { text: `${gaps.length} of ${DATA.themes.length}` })),
+    el('p', { class: 'groupnote', style: 'margin:8px 0 0', text: gaps.length ? gaps.map(t => nice(t.id)).join(' · ') : 'Every theme has at least one artist in mind.' }),
+    el('p', { class: 'groupnote', style: 'margin:6px 0 0', text: 'An artist counts for a theme when the theme is named under "Cards" in their file.' }));
+  if (!DATA.artists.length) return root.replaceChildren(panel, el('div', { class: 'empty' }, 'No artists yet. Add one by copying ', el('code', { text: 'artists/_TEMPLATE.md' }), ' in the repository.'));
+  const ORDER = ['confirmed', 'contacted', 'prospect', 'declined'];
+  const sorted = [...DATA.artists].sort((x, y) => ORDER.indexOf(x.status) - ORDER.indexOf(y.status));
+  root.replaceChildren(panel, el('div', { class: 'grid', style: 'grid-template-columns:repeat(auto-fill,minmax(240px,1fr))' }, sorted.map(a => {
     const site = safeUrl(a.website);
     return el('div', { class: 'stream' }, el('h3', {}, a.name, el('small', { text: nice(a.status) })),
       el('p', { class: 'groupnote', text: [a.village, a.style].filter(Boolean).join(' · ') }),
       a.sections.filter(s => s.title === 'About' && s.text).map(s => el('p', { text: s.text, style: 'font-size:14px;margin:0 0 8px' })),
+      el('p', { class: 'groupnote', text: 'Themes: ' + (themesOf(a).map(nice).join(', ') || 'none named yet') }),
       el('p', { class: 'groupnote', text: 'Cards: ' + (DATA.cards.filter(c => c.artist === a.name).map(c => c.name).join(', ') || 'none yet') }),
       site && el('a', { href: site, rel: 'noopener', target: '_blank', text: 'Website' }));
   })));
@@ -230,6 +317,20 @@ function table(rows, cols, emptyFile) {
   return el('div', { class: 'tablewrap' }, el('table', {}, el('thead', {}, el('tr', {}, cols.map(c => el('th', { text: c[1] })))),
     el('tbody', {}, rows.map(r => el('tr', {}, cols.map(c => el('td', { class: c[2] ? 'num' : '', text: c[2] ? c[2](r[c[0]]) : r[c[0]] })))))));
 }
+function renderSources() {
+  const root = document.getElementById('sources');
+  const intro = el('p', { class: 'groupnote', text: 'The documents our wisdom comes from. Files live in the Drive folder sources/, one subfolder per theme; this list comes from sources/sources.csv.' });
+  if (!DATA.sources.length) return root.replaceChildren(intro, el('div', { class: 'empty' }, 'No sources yet. Drop a document in Drive under sources/, then add a row to ', el('code', { text: 'sources/sources.csv' }), ' or ask your Claude to index it.'));
+  const name = id => (DATA.cards.find(c => c.id === id) || { name: id }).name;
+  root.replaceChildren(...[intro, DATA.themes.map(t => {
+    const list = DATA.sources.filter(x => x.theme === t.id);
+    return list.length ? [el('h2', { class: 'group', text: `${nice(t.id)} (${list.length})` }), el('div', { class: 'tablewrap' }, el('table', {},
+      el('thead', {}, el('tr', {}, ['Source', 'Cards', 'Given by', 'Quote?', 'Notes'].map(h => el('th', { text: h })))),
+      el('tbody', {}, list.map(x => el('tr', {},
+        el('td', {}, safeUrl(x.drive_link) ? el('a', { href: x.drive_link, target: '_blank', rel: 'noopener', text: x.title }) : x.title),
+        el('td', { text: x.cards.map(name).join(', ') }), el('td', { text: x.given_by }), el('td', { text: x.can_quote }), el('td', { text: x.notes }))))))] : [];
+  }), DATA.sources.some(x => !x.theme) ? el('p', { class: 'groupnote', text: 'Some rows have no theme and are not shown.' }) : null].flat(Infinity).filter(Boolean));
+}
 function renderStores() {
   document.getElementById('stores').replaceChildren(table(DATA.stores, [['name', 'Store'], ['area', 'Area'], ['type', 'Type'], ['status', 'Status'], ['owner', 'Who is on it'], ['notes', 'Notes']], 'stores/stores.csv'));
 }
@@ -237,12 +338,12 @@ function renderBudget() {
   const idr = v => { const n = Number(String(v).replace(/[^\d.-]/g, '')); return v && !isNaN(n) ? 'Rp ' + n.toLocaleString('en-US') : (v || ''); };
   const total = DATA.budget.reduce((s, r) => s + (Number(String(r.amount_idr).replace(/[^\d.-]/g, '')) || 0), 0);
   document.getElementById('budget').replaceChildren(
-    DATA.budget.length ? el('div', { class: 'stats' }, el('div', { class: 'stat' }, el('b', { text: idr(total) }), el('span', { text: 'total of all lines' }))) : null,
+    DATA.budget.length ? el('div', { class: 'stats' }, el('div', { class: 'stat' }, el('b', { text: idr(total) }), el('span', { text: 'total of all lines' }))) : '',
     table(DATA.budget, [['item', 'Item'], ['category', 'Category'], ['amount_idr', 'Amount', idr], ['status', 'Status'], ['notes', 'Notes']], 'budget/budget.csv'));
 }
 
 fetch('data.json', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
-  DATA = d; tabs(); renderCards(); renderArtists(); renderPlan(); renderStores(); renderBudget();
+  DATA = d; VOTERS = [...new Set(d.cards.flatMap(c => Object.keys(c.picks)))]; tabs(); renderCards(); renderSources(); renderArtists(); renderPlan(); renderStores(); renderBudget();
   document.getElementById('foot').textContent = 'Last built ' + new Date(d.built).toLocaleString();
   document.getElementById('dlg').addEventListener('click', e => { if (e.target.id === 'dlg') e.target.close(); });
 }).catch(() => {
