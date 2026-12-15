@@ -21,7 +21,7 @@ Your Claude now follows the same rules as everyone else's, so all our work fits 
 
 ## 3. Look around
 
-- **The hub website** shows all the cards, artists, tasks, stores and budget in one place. Ask Adrian for the link.
+- **The hub website** shows all the cards, artists, tasks, stores and budget in one place: https://adroart.github.io/balicards/
 - **The card ideas** are in the `cards` folder, one file each.
 - **The to-do list** is `plan/tasks.csv`. Put your name in the `owner` column of anything you take on.
 

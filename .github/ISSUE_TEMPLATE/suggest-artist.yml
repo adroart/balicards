@@ -1,0 +1,28 @@
+name: Suggest an artist
+description: Propose a Balinese artist we could feature.
+title: "Artist: "
+labels: ["artist"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Artist name
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: Village or area
+  - type: input
+    id: link
+    attributes:
+      label: Link to their work (Instagram, website)
+  - type: textarea
+    id: why
+    attributes:
+      label: Why they would fit, and which cards or themes
+  - type: dropdown
+    id: contact
+    attributes:
+      label: Do you know them personally?
+      options: ["yes", "no"]

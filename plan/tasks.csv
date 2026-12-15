@@ -1,11 +1,11 @@
 workstream,task,owner,status,notes
 company,Set up the shared repository and folder structure,Adrian,done,
-company,Create the shared Google Drive folder and add its link to docs/google-drive.md,,todo,
+company,Create the shared Google Drive folder and add its link to docs/google-drive.md,,done,Created 2026-12-15. Still to be shared with the leads
 company,Invite the other leads to the repository,,todo,
 company,Choose the company name,,todo,See company/name-ideas.md
 company,Choose the deck name,,todo,See company/name-ideas.md
 company,Agree how proceeds are shared with artists and advisors,,todo,
-cards,Brainstorm at least 100 card ideas,,doing,Seed ideas added on 2026-11-28
+cards,Brainstorm at least 100 card ideas,Adrian,done,150 ideas on 2026-12-02: 53 seed plus 97 long list
 cards,Choose our cultural advisors,,todo,See docs/cultural-review.md
 cards,Vote the long list down to a shortlist,,todo,
 cards,Write full text for each shortlisted card,,todo,
@@ -17,7 +17,7 @@ artists,Agree fee and rights terms for artists,,todo,
 artists,Pair each shortlisted card with an artist,,todo,
 artists,Collect artist bios and photos for the website,,todo,
 website,Build the internal visual hub,Adrian,done,
-website,Turn on the hub so the team can open it by link,,todo,
+website,Turn on the hub so the team can open it by link,Adrian,done,Live at https://adroart.github.io/balicards/ since 2026-12-15
 website,Register the domain,,todo,
 website,Design the public website with artist showcase,,todo,
 printing,Decide card size and stock,,todo,
@@ -31,3 +31,17 @@ stores,Prepare a one page sell sheet for stores,,todo,
 marketing,Write the story of the deck,,todo,
 marketing,Plan the launch event,,todo,
 marketing,Set up the Instagram account,,todo,
+company,Name a lead for each workstream in PLAN.md,,todo,
+company,Decide whose account pays costs until the company exists,,todo,See SETUP.md
+company,Register the domain for the chosen name,,todo,
+cards,Approach two or three cultural advisors,,todo,See docs/cultural-review.md
+cards,Run voting round 1 (brainstorm to about 80),,todo,See docs/shortlisting.md
+cards,Check the shortlist for balance across themes,,todo,See docs/shortlisting.md
+artists,Decide one artist or many and how cards are split,,todo,
+artists,Sign artist agreements,,todo,
+website,Make the Google Form for people without GitHub,,todo,See docs/intake.md
+printing,Fill in printing/specs.md,,todo,
+budget,Fill in budget/cost-model.md from the quotes,,todo,
+marketing,Reserve the Instagram handle,,todo,
+marketing,Fill in marketing/launch-plan.md,,todo,
+cards,Advisor pass on the 150 long-list names and one-liners,,todo,See docs/content-direction.md

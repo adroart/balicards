@@ -1,0 +1,28 @@
+name: Suggest a store
+description: A shop, studio, hotel or gallery that could carry the deck.
+title: "Store: "
+labels: ["store"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Store name
+    validations:
+      required: true
+  - type: input
+    id: area
+    attributes:
+      label: Area (for example Ubud, Canggu, Sanur)
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options: [bookshop, gift shop, yoga or retreat, hotel, gallery, cafe, market, other]
+  - type: input
+    id: contact
+    attributes:
+      label: Contact person, if known
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes

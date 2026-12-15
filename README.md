@@ -4,6 +4,12 @@ An oracle card set rooted in Bali: its directions, waters, calendars, ceremonies
 
 This repository is the shared home for the whole project. Everything written lives here, so everyone on the team (and everyone's AI assistant) works from the same place.
 
+## The plan
+
+[PLAN.md](PLAN.md) is the whole project on one page: phases, workstreams, decisions and tools. [SETUP.md](SETUP.md) lists the one-time setup steps still waiting on a person.
+
+Hub website: https://adroart.github.io/balicards/
+
 ## Where things are
 
 | Folder | What lives there |

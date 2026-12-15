@@ -1,0 +1,30 @@
+name: Suggest a card
+description: Propose an idea for a card in the deck.
+title: "Card idea: "
+labels: ["card idea"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Card name
+      description: For example Tirta Empul, Nyepi, Dewi Sri.
+    validations:
+      required: true
+  - type: dropdown
+    id: theme
+    attributes:
+      label: Theme
+      options: [nawa-sanga, water, calendar, ceremony, offerings, deities-and-spirits, nature, arts, philosophy, daily-life, not sure]
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What it is and why it belongs in the deck
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Where this knowledge comes from
+      description: A person, a village, a book, a temple. Say if you are unsure.

@@ -14,3 +14,5 @@ Use one of these exact values in a card's `theme` field. To propose a new theme,
 | `arts` | Dance, music, masks, carving, weaving, painting |
 | `philosophy` | Guiding ideas such as Tri Hita Karana and Rwa Bhineda |
 | `daily-life` | Village, family, compound, community |
+| `places-and-gates` | Gates, shrines, temples and the shape of the compound |
+| `stories-and-heroes` | Epic heroes and Balinese tales told in dance and shadow play |
