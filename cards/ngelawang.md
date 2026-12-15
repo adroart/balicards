@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Tradisi%20Ngelawang.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Tradisi_Ngelawang.jpg
 advisor_review: pending
 ---
 

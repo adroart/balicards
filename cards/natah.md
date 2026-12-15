@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Sikut-Natah-Arsitektur%20Tradisional%20Bali.png?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Sikut-Natah-Arsitektur_Tradisional_Bali.png
 advisor_review: pending
 ---
 

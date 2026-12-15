@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Metegen%20tegenan%20dan%20mesuun%20suunan.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Metegen_tegenan_dan_mesuun_suunan.jpg
 advisor_review: pending
 ---
 

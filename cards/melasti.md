@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Seed list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Melasti%20di%20segara.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Melasti_di_segara.jpg
 advisor_review: pending
 ---
 

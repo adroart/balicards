@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Seed list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Bali%20028%20-%20Ubud%20-%20offering.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Bali_028_-_Ubud_-_offering.jpg
 advisor_review: pending
 ---
 

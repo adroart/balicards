@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Seed list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Rice%20fields%20at%20Jatiluwih.%20Bali%2C%20Indonesia.JPG?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Rice_fields_at_Jatiluwih._Bali%2C_Indonesia.JPG
 advisor_review: pending
 ---
 

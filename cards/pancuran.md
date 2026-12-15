@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Pura%20Tirta%20Empul%201998%2003.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Pura_Tirta_Empul_1998_03.jpg
 advisor_review: pending
 ---
 

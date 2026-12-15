@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Penunggun%20karang%20.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Penunggun_karang_.jpg
 advisor_review: pending
 ---
 

@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Penglukatan%20Pancoran%20Solas%2C%20Bali%2C%20Indonesia.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Penglukatan_Pancoran_Solas%2C_Bali%2C_Indonesia.jpg
 advisor_review: pending
 ---
 

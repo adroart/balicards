@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Mother%20Temple%20of%20Besakih.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Mother_Temple_of_Besakih.jpg
 advisor_review: pending
 ---
 

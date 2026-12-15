@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Sanghyang%20dedari%20dance.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Sanghyang_dedari_dance.jpg
 advisor_review: pending
 ---
 

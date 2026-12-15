@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Seed list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Karang%20Boma%20-%20Bale%20Banjar%20Ubud%20Kelod%202.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Karang_Boma_-_Bale_Banjar_Ubud_Kelod_2.jpg
 advisor_review: pending
 ---
 

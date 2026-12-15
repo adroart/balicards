@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Balinese%20house%20compound.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Balinese_house_compound.jpg
 advisor_review: pending
 ---
 

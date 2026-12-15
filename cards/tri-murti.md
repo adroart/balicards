@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Pura%20Ulun%20Beratan%2C%20Bali.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Pura_Ulun_Beratan%2C_Bali.jpg
 advisor_review: pending
 ---
 

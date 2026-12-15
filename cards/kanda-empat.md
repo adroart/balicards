@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Melukat%20di%20Pura%20Tirta%20Empul.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Melukat_di_Pura_Tirta_Empul.jpg
 advisor_review: pending
 ---
 

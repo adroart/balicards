@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Seed list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Pura%20Dalem%20Agung%20Padangtegal.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Pura_Dalem_Agung_Padangtegal.jpg
 advisor_review: pending
 ---
 

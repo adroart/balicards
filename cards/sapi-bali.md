@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Banteng%20Domesticated%20Bali%20Bull.PNG?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Banteng_Domesticated_Bali_Bull.PNG
 advisor_review: pending
 ---
 

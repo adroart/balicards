@@ -5,6 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Pura%20Tanah%20Lot%2C%20Bali%2C%20Indonesia%2C%2020220827%201007%201147.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Pura_Tanah_Lot%2C_Bali%2C_Indonesia%2C_20220827_1007_1147.jpg
 advisor_review: pending
 ---
 
