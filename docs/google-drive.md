@@ -13,4 +13,4 @@ Bali Cards (shared folder)
 
 When you add a file to Drive, paste its share link into the matching card or artist file here (`image:` or `photo:`).
 
-**Shared Drive folder link:** not created yet. Add it here once it exists.
+**Shared Drive folder link:** [Bali Cards](https://drive.google.com/drive/folders/1JmWm0RVLFQrCiL8FGsfN8_SPVuQ53lrL)
