@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Seed list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Tarian%20ogoh-ogoh%20or%20Ogoh%20-%20ogoh%20dance.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Tarian_ogoh-ogoh_or_Ogoh_-_ogoh_dance.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Ogoh-ogoh%20Kuta%202018.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Ogoh-ogoh_Kuta_2018.jpg
 advisor_review: pending
 ---
 

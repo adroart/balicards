@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Bali%20Aga%20architecture%20in%20Tenganan-01.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Bali_Aga_architecture_in_Tenganan-01.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Cockfighting%20Pavilion%2C%20Pura%20Taman%20Ayun%201490.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Cockfighting_Pavilion%2C_Pura_Taman_Ayun_1490.jpg
 advisor_review: pending
 ---
 

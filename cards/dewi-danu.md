@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Seed list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Patung%20Dewi%20Danu%2C%20Batur%20MWD%2001.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Patung_Dewi_Danu%2C_Batur_MWD_01.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Bratan%20Bali%20Indonesia%20Balinese-family-after-Puja-01.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Bratan_Bali_Indonesia_Balinese-family-after-Puja-01.jpg
 advisor_review: pending
 ---
 

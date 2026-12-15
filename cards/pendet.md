@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Pendet%20Dance.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Pendet_Dance.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Tari%20Pendet.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Tari_Pendet.jpg
 advisor_review: pending
 ---
 

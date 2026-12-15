@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/COLLECTIE%20TROPENMUSEUM%20Meru%20bij%20een%20tempel%20op%20Bali%20TMnr%2060049047.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Meru_bij_een_tempel_op_Bali_TMnr_60049047.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Ulun%20Temple%20on%20Lake%20Bratan%20(7609679414).jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Ulun_Temple_on_Lake_Bratan_(7609679414).jpg
 advisor_review: pending
 ---
 

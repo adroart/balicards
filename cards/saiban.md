@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Balinese%20Hindu%20Puja%20Offerings%2C%20Ubud%20Bali%20Indonesia%202010.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Balinese_Hindu_Puja_Offerings%2C_Ubud_Bali_Indonesia_2010.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Bali%20051%20-%20Ubud%20-%20making%20offerings.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Bali_051_-_Ubud_-_making_offerings.jpg
 advisor_review: pending
 ---
 

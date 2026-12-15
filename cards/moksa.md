@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Hindu%20grave%20in%20Bali.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Hindu_grave_in_Bali.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Aum%20Om%20dark%20red%20circle%20hollow%20tomato.svg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Aum_Om_dark_red_circle_hollow_tomato.svg
 advisor_review: pending
 ---
 

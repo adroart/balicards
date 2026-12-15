@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Bangly-Regency%20Bali%20Indonesia%20Lake-Batur-01.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Bangly-Regency_Bali_Indonesia_Lake-Batur-01.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/View%20Of%20Mt.Batur%20on%20April%208th%202026.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:View_Of_Mt.Batur_on_April_8th_2026.jpg
 advisor_review: pending
 ---
 

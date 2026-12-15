@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Kebun%20Raya%20Bali%20Candi%20Bentar%20IMG%208794.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Kebun_Raya_Bali_Candi_Bentar_IMG_8794.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Pura%20Lempuyang%20Luhur%2C%20Gunung%20Lempuyang%2C%20Bali%20(492079834).jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Pura_Lempuyang_Luhur%2C_Gunung_Lempuyang%2C_Bali_(492079834).jpg
 advisor_review: pending
 ---
 

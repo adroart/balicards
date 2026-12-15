@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Seed list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Hindu%20grave%20in%20Bali.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Hindu_grave_in_Bali.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/EndlessKnot03d.png?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:EndlessKnot03d.png
 advisor_review: pending
 ---
 

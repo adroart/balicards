@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Bali%20051%20-%20Ubud%20-%20making%20offerings.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Bali_051_-_Ubud_-_making_offerings.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Plumeria%20rubra-4.JPG?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Plumeria_rubra-4.JPG
 advisor_review: pending
 ---
 

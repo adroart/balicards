@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Lamak%20nganten%20Galungan%20Ubud%20Bali%2020120906b.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Lamak_nganten_Galungan_Ubud_Bali_20120906b.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Lamak%20nganten%20Galungan%20Ubud%20Bali%2020120906a.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Lamak_nganten_Galungan_Ubud_Bali_20120906a.jpg
 advisor_review: pending
 ---
 

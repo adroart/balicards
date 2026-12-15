@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Seed list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Bali%20%E2%80%93%20Uluwatu%20Sunset%20Temple%20(2688824850).jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Bali_%E2%80%93_Uluwatu_Sunset_Temple_(2688824850).jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Rudra.gif?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Rudra.gif
 advisor_review: pending
 ---
 

@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Coconut%20tree%2C%20Ubud%2C%20Bali%2C%2020220822%201455%200153.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Coconut_tree%2C_Ubud%2C_Bali%2C_20220822_1455_0153.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Cocos%20nucifera%20-%20K%C3%B6hler%E2%80%93s%20Medizinal-Pflanzen-187.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Cocos_nucifera_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-187.jpg
 advisor_review: pending
 ---
 

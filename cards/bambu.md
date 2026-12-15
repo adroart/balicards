@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Bamboo%20Bridge%20-%20Bali.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Bamboo_Bridge_-_Bali.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Bamboo%20forest.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Bamboo_forest.jpg
 advisor_review: pending
 ---
 

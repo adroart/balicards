@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Pura%20Taman%20Ayun%20terletak%20di%20Mengwi%2C%20Bali.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Pura_Taman_Ayun_terletak_di_Mengwi%2C_Bali.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Pura%20taman%20ayun.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Pura_taman_ayun.jpg
 advisor_review: pending
 ---
 

@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Seed list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Peran%20Remaja%20Perempuan%20dalam%20Tradisi%20Sanghyang%20Dedari.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Peran_Remaja_Perempuan_dalam_Tradisi_Sanghyang_Dedari.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Shiva%20-%20Hindu%20Pantheon.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Shiva_-_Hindu_Pantheon.jpg
 advisor_review: pending
 ---
 

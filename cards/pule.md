@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Sumber%20Pule%20Kediri.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Sumber_Pule_Kediri.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Alstonia%20scholaris.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Alstonia_scholaris.jpg
 advisor_review: pending
 ---
 

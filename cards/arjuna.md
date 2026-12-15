@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/COLLECTIE%20TROPENMUSEUM%20Houten%20wajang%20golek%20pop%20mogelijk%20Arjuna%20TMnr%208-192.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Houten_wajang_golek_pop_mogelijk_Arjuna_TMnr_8-192.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Arjuna%20statue.JPG?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Arjuna_statue.JPG
 advisor_review: pending
 ---
 

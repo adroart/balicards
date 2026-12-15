@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Seed list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Penjor%20Galungan%20Ubud%20Bali%2020120906c.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Penjor_Galungan_Ubud_Bali_20120906c.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Penjor2025.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Penjor2025.jpg
 advisor_review: pending
 ---
 

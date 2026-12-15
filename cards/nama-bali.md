@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/COLLECTIE%20TROPENMUSEUM%20Portert%20van%20twee%20jonge%20Balinese%20danseressen%20TMnr%2010004678b.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Portert_van_twee_jonge_Balinese_danseressen_TMnr_10004678b.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Balinese%20couple%20in%20traditional%20drees.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Balinese_couple_in_traditional_drees.jpg
 advisor_review: pending
 ---
 

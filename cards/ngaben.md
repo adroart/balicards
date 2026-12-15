@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Seed list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Ngaben%20di%20Nusa%20Penida.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Ngaben_di_Nusa_Penida.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/BaliCremationTower.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:BaliCremationTower.jpg
 advisor_review: pending
 ---
 

@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Sita%20captive.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Sita_captive.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/R%C4%81ma%20slays%20R%C4%81va%E1%B9%87a.png?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:R%C4%81ma_slays_R%C4%81va%E1%B9%87a.png
 advisor_review: pending
 ---
 

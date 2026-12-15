@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Bali%20Aga%20tree%20shrine.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Bali_Aga_tree_shrine.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Taksu.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Taksu.jpg
 advisor_review: pending
 ---
 

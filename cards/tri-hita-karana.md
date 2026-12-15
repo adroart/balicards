@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Seed list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Rice%20Terrace%20in%20Bali%20-%20Subak%2001.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Rice_Terrace_in_Bali_-_Subak_01.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Rice%20terraces%20in%20Jatiluwih%2C%20Tabanan%20Regency%2C%20Bali%2C%20Indonesia.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Rice_terraces_in_Jatiluwih%2C_Tabanan_Regency%2C_Bali%2C_Indonesia.jpg
 advisor_review: pending
 ---
 

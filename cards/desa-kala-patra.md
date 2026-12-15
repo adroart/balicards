@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Seed list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Usaba%20Dangsil%20Karangasem.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Usaba_Dangsil_Karangasem.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Kehidupan%20di%20Desa%20Bali%20Klasik.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Kehidupan_di_Desa_Bali_Klasik.jpg
 advisor_review: pending
 ---
 

@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Kuta%20Bali%20Indonesia%20Pura-Jagatnatha-02.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Kuta_Bali_Indonesia_Pura-Jagatnatha-02.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/TamTam.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:TamTam.jpg
 advisor_review: pending
 ---
 

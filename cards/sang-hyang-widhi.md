@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Jagatnatha%20Great%20Temple%20Denpasar.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Jagatnatha_Great_Temple_Denpasar.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Acintya%20Bali.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Acintya_Bali.jpg
 advisor_review: pending
 ---
 

@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Kain%20geringsing%20wayang%20(ceremonial%20cloth%20with%20mythical%20figures)%20LACMA%20M.90.22%20(2%20of%202).jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Kain_geringsing_wayang_(ceremonial_cloth_with_mythical_figures)_LACMA_M.90.22_(2_of_2).jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Geringsingi%20texttile%20in%20use.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Geringsingi_texttile_in_use.jpg
 advisor_review: pending
 ---
 

@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Calon%20Arang%20dance%2C%20Bali%20The%20Isle%20of%20the%20Gods%2C%20pp74-75.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Calon_Arang_dance%2C_Bali_The_Isle_of_the_Gods%2C_pp74-75.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Satua%20Calonarang%20performance%20by%20AyuBulan%20Legong%20Dance%20Group%2C%20International%20Conference%20on%20Feminism%2C%202016-09-24%2002.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Satua_Calonarang_performance_by_AyuBulan_Legong_Dance_Group%2C_International_Conference_on_Feminism%2C_2016-09-24_02.jpg
 advisor_review: pending
 ---
 

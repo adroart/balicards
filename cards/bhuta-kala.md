@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Long list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/COLLECTIE%20TROPENMUSEUM%20Wajangpop%20voorstellende%20Brahma%20Murti%20behorend%20bij%20de%20Tripurusa%20of%20de%20Trimurti%20TMnr%20261-13.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Wajangpop_voorstellende_Brahma_Murti_behorend_bij_de_Tripurusa_of_de_Trimurti_TMnr_261-13.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Ogoh-ogoh%20Kuta%202018.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Ogoh-ogoh_Kuta_2018.jpg
 advisor_review: pending
 ---
 

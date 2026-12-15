@@ -5,8 +5,8 @@ status: brainstorm
 proposed_by: Seed list (AI draft)
 artist:
 image:
-placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Bali%20-%20Temple%20gate.jpg?width=480
-placeholder_credit: https://commons.wikimedia.org/wiki/File:Bali_-_Temple_gate.jpg
+placeholder_image: https://commons.wikimedia.org/wiki/Special:FilePath/Bangalore%20Shiva.jpg?width=480
+placeholder_credit: https://commons.wikimedia.org/wiki/File:Bangalore_Shiva.jpg
 advisor_review: pending
 ---
 
