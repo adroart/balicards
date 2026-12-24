@@ -1,7 +1,7 @@
 ---
 name: Trisandya
 theme: ceremony
-status: brainstorm
+status: review
 proposed_by: Long list (AI draft)
 artist:
 image:
@@ -12,20 +12,24 @@ advisor_review: pending
 
 ## Essence
 
-The prayer said three times a day, at dawn, noon and dusk.
+Three times a day the prayer comes over the rooftops and calls the mind home.
 
 ## Meaning
 
-To be written.
+At about six in the morning, noon and six in the evening, the Puja Tri Sandhya sounds from loudspeakers, radio and television across Bali. Its opening lines come from the Gayatri mantra, an old hymn to the light. The prayer in its present form is quite young. It was arranged and taught in the mid twentieth century, when Balinese Hindus were seeking recognition of their religion in the new Indonesia, and children learned it at school from the 1950s. It asks for clear thought, praises the divine, admits human faults and ends with shanti, peace, said three times. The hours it marks, dawn, midday and dusk, have long been felt as moments of change that are best met with some attention.
 
 ## Guidance
 
-To be written.
+Three small pauses can hold a whole day together. You have been running from one end to the other without a joint in the middle. Set three quiet alarms: waking, noon, dusk. At each, stop for a minute. Ask for clear thoughts, admit one mistake, wish peace on someone. No special words are needed. Just come home, three times.
 
 ## Cultural notes and sources
 
-None yet.
+Sources read for this card:
+- Wikipedia, Trisandya: https://en.wikipedia.org/wiki/Trisandya
+- Smithsonian Folklife, the Balinese call to prayer: https://folklife.si.edu/magazine/balinese-call-to-prayer
 
 ## Open questions
 
-This is a long-list idea drafted by an AI assistant on 2026-12-02. Every fact, spelling and association here needs checking by a cultural advisor.
+This text was drafted by an AI assistant from published sources. No Balinese advisor has read it yet.
+
+- Are you comfortable with the card saying that the prayer in this form dates from the mid twentieth century?

@@ -1,7 +1,7 @@
 ---
 name: Rwa Bhineda
 theme: philosophy
-status: brainstorm
+status: review
 proposed_by: Seed list (AI draft)
 artist:
 image:
@@ -12,20 +12,25 @@ advisor_review: pending
 
 ## Essence
 
-Two opposites that need each other, held in balance rather than defeated.
+Night leans on day, and neither would have a name without the other.
 
 ## Meaning
 
-To be written.
+Rwa Bhineda means the two that differ. Day and night, mountain and sea, joy and sorrow, clean and unclean: each needs the other in order to exist. You see it all over Bali in the poleng, the black and white checked cloth tied around statues, trees and drums. Many versions have grey between the black and the white, where the two meet. In the drama of Barong and Rangda the fight ends without a victor. This is not a claim that harm does not matter. People still choose, protect and make amends. It is a way of seeing that nothing is served by trying to destroy one half of life. Balance has to be found again and again, as a person carrying two buckets adjusts with every step.
 
 ## Guidance
 
-To be written.
+You are trying to get rid of one side. It may be sadness, doubt, a difficult person, or your own shadow. Ask what the other side is doing for the whole. If there were no night, when would you rest? Put both in front of you and give each an honest sentence. Then stand in the grey between them for a while. The next step is easier to feel from there.
 
 ## Cultural notes and sources
 
-None yet.
+Sources read for this card:
+- NOW! Bali, Kain Poleng: https://www.nowbali.co.id/kain-poleng-balis-chequered-cloth-of-balance/
+- Wikipedia, Rangda: https://en.wikipedia.org/wiki/Rangda
 
 ## Open questions
 
-This is a seed idea drafted by an AI assistant. Every fact, spelling and association here needs checking by a cultural advisor.
+This text was drafted by an AI assistant from published sources. No Balinese advisor has read it yet.
+
+- Is rwa bhineda correctly explained as two opposites that need each other?
+- Is grey an important part of the meaning of poleng in your tradition?

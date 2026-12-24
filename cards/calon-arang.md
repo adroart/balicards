@@ -1,7 +1,7 @@
 ---
 name: Calon Arang
 theme: stories-and-heroes
-status: brainstorm
+status: review
 proposed_by: Long list (AI draft)
 artist:
 image:
@@ -12,20 +12,25 @@ advisor_review: pending
 
 ## Essence
 
-The tale of the widow of Girah, the source of the Rangda and Barong dramas.
+A widow's rage becomes a plague, and the cure begins with knowing her story.
 
 ## Meaning
 
-To be written.
+Calon Arang was a widow of Girah, in East Java, in the days of King Airlangga. She was learned and powerful in magic. No man dared to marry her daughter Ratna Manggali, because of the mother's reputation, and in her anger the widow called on Durga and sent sickness over the land. The king's soldiers failed. The sage Mpu Bharadah then sent his pupil Bahula, who married the daughter and brought out the book on which the mother's power rested. She was defeated in the end, and in some versions released from her wrongs. In Bali the story is played near graveyards at night and is treated with great caution. Modern writers have looked at it again and asked what a village does to a woman whom everyone fears.
 
 ## Guidance
 
-To be written.
+Anger that has not been heard does not disappear, it spreads. Whose is it? Perhaps yours, for an insult to somebody you love. Read the book of it before you burn anything: what happened, who was shut out, what was never said. Take the hurt seriously and do not excuse the harm. Then do something the story's village did not do in time. Go and speak to her.
 
 ## Cultural notes and sources
 
-None yet.
+Sources read for this card:
+- Wikipedia, Calon Arang: https://en.wikipedia.org/wiki/Calon_Arang
+- Wikipedia, Rangda: https://en.wikipedia.org/wiki/Rangda
 
 ## Open questions
 
-This is a long-list idea drafted by an AI assistant on 2026-12-02. Every fact, spelling and association here needs checking by a cultural advisor.
+This text was drafted by an AI assistant from published sources. No Balinese advisor has read it yet.
+
+- Is it respectful to include the Calon Arang story in a deck?
+- Should the magic book and the graveyard performance be left out?

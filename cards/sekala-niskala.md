@@ -1,7 +1,7 @@
 ---
 name: Sekala and Niskala
 theme: philosophy
-status: brainstorm
+status: review
 proposed_by: Seed list (AI draft)
 artist:
 image:
@@ -12,20 +12,24 @@ advisor_review: pending
 
 ## Essence
 
-The seen and the unseen worlds, both real and always intertwined.
+Half of what is happening here cannot be seen, and it still needs a place at the table.
 
 ## Meaning
 
-To be written.
+Sekala is what the senses can reach. Niskala is what they cannot: gods, ancestors, spirits, moods, forces. Balinese life assumes that both are here at once and that they affect each other. If a business fails or a child falls ill, a family may see a doctor and an accountant, and also ask whether a shrine has been neglected or a ceremony left undone. Neither step cancels the other. A temple festival works the same way. The visible part is a great deal of cooking, sweeping and parking, and the invisible part is why anybody bothers. Visitors often photograph the first and sense the second. You do not have to share the belief to notice that a room can be full of something nobody is mentioning.
 
 ## Guidance
 
-To be written.
+You have dealt with the visible part. Now ask about the other half. What is unspoken in this room, this family, this decision? Who is absent and still has influence? Take the practical step, by all means see the doctor and pay the bill. Then do something for the unseen side: light a candle, visit a grave, say the thing that everyone is stepping around.
 
 ## Cultural notes and sources
 
-None yet.
+Sources read for this card:
+- NOW! Bali, the Balinese and their gods: https://www.nowbali.co.id/nyungsung-betara-the-balinese-and-their-gods/
+- Detik Bali, Kajeng Kliwon (Indonesian): https://www.detik.com/bali/budaya/d-6588792/makna-kajeng-kliwon-menurut-hindu-di-bali
 
 ## Open questions
 
-This is a seed idea drafted by an AI assistant. Every fact, spelling and association here needs checking by a cultural advisor.
+This text was drafted by an AI assistant from published sources. No Balinese advisor has read it yet.
+
+- Is it helpful to say that people seek both medical and spiritual help?
