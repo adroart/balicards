@@ -1,7 +1,7 @@
 ---
 name: Sad Ripu: The Six Enemies
 theme: philosophy
-status: brainstorm
+status: review
 proposed_by: Long list (AI draft)
 artist:
 image:
@@ -12,20 +12,25 @@ advisor_review: pending
 
 ## Essence
 
-Desire, anger, greed, confusion, pride and jealousy, the inner foes to tame.
+Six enemies live inside the house, and they answer to their names.
 
 ## Meaning
 
-To be written.
+The sad ripu are the six foes within. Kama is desire, lobha is greed, krodha is anger, mada is intoxication, moha is confusion and matsarya is envy. In Balinese teaching these are the enemies worth watching, since they do more damage than most people outside. At the tooth filing ceremony six upper teeth are smoothed as a sign that a young adult will try to govern them. To tame them is the goal. Desire keeps the species going, and anger can defend a child. They become enemies when they start giving the orders. They work best in the dark, dressed up as good reasons. Greed calls itself prudence, and envy calls itself fairness. Hearing them by their right names already takes away part of their strength.
 
 ## Guidance
 
-To be written.
+One of the six is sitting in your chair. No shame in it, everyone has the same six. Which is it today: wanting, grasping, rage, a head that is not clear, muddle or envy? Say its name aloud, without excuses. Thank it for whatever it was trying to protect. Then ask it to move to the back seat, and take the wheel yourself for the next hour.
 
 ## Cultural notes and sources
 
-None yet.
+Sources read for this card:
+- NOW! Bali, the tools of tooth filing: https://www.nowbali.co.id/piranti-mepandes-tools-of-the-tooth-filing/
+- Detik Bali, Metatah or Mepandes (Indonesian): https://www.detik.com/bali/budaya/d-6718374/mengenal-metatah-atau-mepandes-upacara-potong-gigi-di-bali
 
 ## Open questions
 
-This is a long-list idea drafted by an AI assistant on 2026-12-02. Every fact, spelling and association here needs checking by a cultural advisor.
+This text was drafted by an AI assistant from published sources. No Balinese advisor has read it yet.
+
+- Is intoxication, rather than pride, the best translation of mada?
+- Are these the spellings you prefer for the six?

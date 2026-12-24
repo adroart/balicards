@@ -1,7 +1,7 @@
 ---
 name: Barong
 theme: deities-and-spirits
-status: brainstorm
+status: review
 proposed_by: Seed list (AI draft)
 artist:
 image:
@@ -12,20 +12,26 @@ advisor_review: pending
 
 ## Essence
 
-The protective spirit in beast form who guards the village.
+Shaggy, bright-eyed and full of mischief, the guardian walks among his people.
 
 ## Meaning
 
-To be written.
+Barong is a protector in the shape of a beast. The best known, Barong Ket, looks something like a lion, with a red mask, bulging eyes, a coat of pale fibre and mirrors, and two dancers inside who must move as one. There are boar, tiger and other forms too, and Barong Landung, a pair of giant human figures. He is linked with Banaspati Raja, lord of the forest. A sacred barong is no stage costume. It is kept in a temple, given offerings and treated as a living protector of the village, brought out on holy days or when there is sickness. In the famous drama he faces Rangda. He snaps his jaws, shakes his beard and makes children shriek with joy. He does not win, exactly. He stands his ground.
 
 ## Guidance
 
-To be written.
+Protection is near you, and it may be warmer and funnier than you expected. Accept it. You may also be called to stand guard for somebody who is frightened. Do it with a big heart and a little noise. Like the two dancers in one coat, find your partner and match your steps. You are not required to defeat the darkness tonight. Just do not leave the gate.
 
 ## Cultural notes and sources
 
-None yet.
+Sources read for this card:
+- Wikipedia, Barong: https://en.wikipedia.org/wiki/Barong_(mythology)
+- NOW! Bali, the rituals behind the Barong dance: https://www.nowbali.co.id/the-sacred-rituals-behind-the-barong-dance/
+- Wikipedia, Rangda: https://en.wikipedia.org/wiki/Rangda
 
 ## Open questions
 
-This is a seed idea drafted by an AI assistant. Every fact, spelling and association here needs checking by a cultural advisor.
+This text was drafted by an AI assistant from published sources. No Balinese advisor has read it yet.
+
+- Is it acceptable to picture a barong on the card, if it does not copy any village's sacred mask?
+- Is Barong correctly linked with Banaspati Raja?

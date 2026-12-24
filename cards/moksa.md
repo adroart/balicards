@@ -1,7 +1,7 @@
 ---
 name: Moksa
 theme: philosophy
-status: brainstorm
+status: review
 proposed_by: Long list (AI draft)
 artist:
 image:
@@ -12,20 +12,25 @@ advisor_review: pending
 
 ## Essence
 
-Liberation, the soul's final freedom and union with the divine.
+The river reaches the sea and no longer needs its name.
 
 ## Meaning
 
-To be written.
+Moksa is release, the last of the five beliefs of Balinese Hinduism. It is the freeing of the soul from the round of birth and death and its return to the divine. Stories tell of holy people who attained it. The priest Nirartha is said to have left the world at Uluwatu, on the cliff above the ocean, without leaving a body behind. For most people it is a distant horizon, and daily religion is about duties, ancestors and neighbours. Still, it gives the rest its direction. Every offering that is made and let go, every ash given to the sea, is a small rehearsal. In the Balinese understanding freedom does not lie in escaping one's duties early. The road there runs straight through them.
 
 ## Guidance
 
-To be written.
+Loosen your hand. You are holding tightly to a result, a title, a version of yourself, and it is tiring you out. Nothing needs to be thrown away. For one hour do your work completely and care nothing about who gets the credit. That is a taste of it. Freedom may feel less like flying off than like finally putting down a bag you forgot you were carrying.
 
 ## Cultural notes and sources
 
-None yet.
+Sources read for this card:
+- Wikipedia, Balinese Hinduism: https://en.wikipedia.org/wiki/Balinese_Hinduism
+- Wikipedia, Dang Hyang Nirartha: https://en.wikipedia.org/wiki/Dang_Hyang_Nirartha
 
 ## Open questions
 
-This is a long-list idea drafted by an AI assistant on 2026-12-02. Every fact, spelling and association here needs checking by a cultural advisor.
+This text was drafted by an AI assistant from published sources. No Balinese advisor has read it yet.
+
+- Is moksa a suitable subject for an oracle card?
+- Is the story of Nirartha at Uluwatu told as moksa in your tradition?
