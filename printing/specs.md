@@ -5,12 +5,12 @@ Fill in each line as it is decided. Print files themselves go in Google Drive un
 ## Cards
 
 - Number of cards:
-- Size (mm):
+- Size (mm): 70 × 120 proposed, not decided
 - Stock and weight (gsm):
 - Finish (matte, gloss, linen):
 - Edges (plain, gilded, coloured):
-- Corner radius:
-- Card back design:
+- Corner radius: 3.5 mm proposed
+- Card back design: split gate and reflection proposed, see `docs/card-design.md`
 
 ## Guidebook
 
