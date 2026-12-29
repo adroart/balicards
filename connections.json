@@ -1,0 +1,14 @@
+{
+  "project": "bali",
+  "readBoundary": "public",
+  "neighbours": [],
+  "registers": [
+    {
+      "file": "CONNECTIONS.md",
+      "kind": "page",
+      "key": "id",
+      "home": "home",
+      "dependsOn": "relies on"
+    }
+  ]
+}

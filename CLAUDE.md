@@ -46,3 +46,7 @@ The team works on cards together in the live workspace: https://claude.ai/artifa
 ## Artists
 
 One file per artist in `artists/`, copied from `artists/_TEMPLATE.md`. Never publish an artist's contact details or artwork without their recorded consent (`consent_to_feature: yes`).
+
+## Names
+
+`CONNECTIONS.md` gives the main pages lasting names. If you move one of those pages, update its home there and keep its name.
