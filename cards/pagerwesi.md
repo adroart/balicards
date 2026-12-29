@@ -1,7 +1,7 @@
 ---
 name: Pagerwesi: The Iron Fence
 theme: calendar
-status: brainstorm
+status: review
 proposed_by: Long list (AI draft)
 artist:
 image:
@@ -12,20 +12,24 @@ advisor_review: pending
 
 ## Essence
 
-A day to strengthen the mind against harm, falling a few days after Saraswati.
+An iron fence is raised around the mind, made of learning, prayer and calm.
 
 ## Meaning
 
-To be written.
+Four days after Saraswati, on the Wednesday of the first week of the Pawukon, comes Pagerwesi. Pager means fence and wesi means iron. The day honours Sang Hyang Pramesti Guru, Siwa as the supreme teacher, and people pray for strength against whatever might weaken them from outside or within. In many parts of Bali it passes quietly, with offerings at the family temple. In Buleleng, in the north, it can be as large a celebration as Galungan, and families visit the graves of relatives. Coming so soon after the day of knowledge, it suggests what knowledge is for. Learning becomes a fence only when it is practised, so that when trouble leans on you, something holds.
 
 ## Guidance
 
-To be written.
+Check your fence. Who or what has been walking straight into your mind lately: worry, gossip, a voice that makes you small? You do not have to fight at the gate all day. Strengthen the posts. Choose one practice that steadies you and one influence to keep outside this week. Good iron is not anger. It simply does not move.
 
 ## Cultural notes and sources
 
-None yet.
+Sources read for this card:
+- Love Bali, Pagerwesi: https://lovebali.baliprov.go.id/article/detail/1721145932367/a-closer-look-at-pagerwesi-holy-day-in-bali
 
 ## Open questions
 
-This is a long-list idea drafted by an AI assistant on 2026-12-02. Every fact, spelling and association here needs checking by a cultural advisor.
+This text was drafted by an AI assistant from published sources. No Balinese advisor has read it yet.
+
+- Is Pagerwesi correctly described as larger in Buleleng than elsewhere?
+- Is Sang Hyang Pramesti Guru the deity honoured on this day?

@@ -1,7 +1,7 @@
 ---
 name: Twalen and Merdah
 theme: stories-and-heroes
-status: brainstorm
+status: review
 proposed_by: Long list (AI draft)
 artist:
 image:
@@ -12,20 +12,27 @@ advisor_review: pending
 
 ## Essence
 
-The servant clowns of the shadow play, who speak the truth in plain Balinese.
+The clown stands lowest in the story, and he is the one who tells the truth.
 
 ## Meaning
 
-To be written.
+In the shadow play the princes speak Old Javanese, which few people understand. So Twalen speaks. He is dark, round and old, with a large belly and a slow, warm voice, and he turns the noble words into everyday Balinese, adding jokes, complaints and advice. Merdah, usually called his son, trots along beside him. They serve the good side, while Delem and Sangut serve the other. Twalen carries the luggage, gets hungry and is frightened by ogres. Then at the crucial moment he says exactly what the hero needs to hear. Those who know him say that he is really a god, an elder brother of Siwa, who chose to come down as a servant. Audiences wait for him. When he appears people lean forward and the children wake up.
 
 ## Guidance
 
-To be written.
+Say it simply. Somebody has made the matter grand and complicated, and maybe it was you. How would you explain it to a tired friend over coffee? Use those words. You do not need rank to be right, and you can be kind and funny while telling the truth. And if a person you usually overlook, a child, a cleaner, an old uncle, makes an odd remark today, listen twice.
 
 ## Cultural notes and sources
 
-None yet.
+Sources read for this card:
+- Wikipedia, Twalen: https://en.wikipedia.org/wiki/Twalen
+- Smithsonian, Balinese wayang (Lisa Gold): https://asia-archive.si.edu/essays/article-gold/
+
+Still needs a source:
+- Merdah, Delem and Sangut and the languages of the play come from general knowledge and search results.
 
 ## Open questions
 
-This is a long-list idea drafted by an AI assistant on 2026-12-02. Every fact, spelling and association here needs checking by a cultural advisor.
+This text was drafted by an AI assistant from published sources. No Balinese advisor has read it yet.
+
+- Is Merdah usually called the son of Twalen in your area?

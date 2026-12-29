@@ -1,7 +1,7 @@
 ---
 name: Tumpek
 theme: calendar
-status: brainstorm
+status: review
 proposed_by: Seed list (AI draft)
 artist:
 image:
@@ -12,20 +12,26 @@ advisor_review: pending
 
 ## Essence
 
-Days in the Pawukon cycle for honouring particular things, such as plants, animals, metal tools and instruments.
+Every thirty-five days Bali pauses to thank the things that serve it.
 
 ## Meaning
 
-To be written.
+When the Saturday of the seven day week meets Kliwon of the five day week, the day is called Tumpek. It happens every thirty-five days, so six fall in one Pawukon cycle, and each has its own object of gratitude. Tumpek Landep is for metal and all that is sharp, from heirloom keris to cars and motorbikes. Tumpek Uduh honours trees and plants, Tumpek Kuningan closes the visit of the ancestors, Tumpek Krulut is for music and affection, Tumpek Kandang for animals, and Tumpek Wayang for the shadow puppets. Offerings may be set on a scooter, a laptop, a mango tree or a cow. Behind them all is respect for the divine source of the thing, and a reminder to use it well.
 
 ## Guidance
 
-To be written.
+Something serves you every day and has never been thanked. Look around: a knife, a car, a tree, an animal, a pair of shoes, your own two hands. Clean it. Repair it if you can. Tell it, or whatever power you feel behind it, that you noticed. Ask as well whether you have been using it for good.
 
 ## Cultural notes and sources
 
-None yet.
+Sources read for this card:
+- Finns Beach Club, the Tumpek days: https://finnsbeachclub.com/guides/bali-tumpek
+- NOW! Bali, Tumpek Landep: https://www.nowbali.co.id/tumpek-landep-bali-blesses-metals/
+- NOW! Bali, Tumpek Kandang: https://www.nowbali.co.id/tumpek-kandang-holy-day-animals/
 
 ## Open questions
 
-This is a seed idea drafted by an AI assistant. Every fact, spelling and association here needs checking by a cultural advisor.
+This text was drafted by an AI assistant from published sources. No Balinese advisor has read it yet.
+
+- Is the short description of each of the six Tumpek days correct?
+- Would you correct the idea that people worship the objects themselves more strongly than this text does?

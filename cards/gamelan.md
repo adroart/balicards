@@ -1,7 +1,7 @@
 ---
 name: Gamelan
 theme: arts
-status: brainstorm
+status: review
 proposed_by: Seed list (AI draft)
 artist:
 image:
@@ -12,20 +12,28 @@ advisor_review: pending
 
 ## Essence
 
-The bronze orchestra whose interlocking parts only make music together.
+No one plays the whole melody, and that is why it shines.
 
 ## Meaning
 
-To be written.
+A gamelan is an orchestra of bronze gongs, metal-keyed instruments, drums, cymbals and flutes. Its glittering speed comes from kotekan, a way of sharing. Two players each have an incomplete pattern, one filling the gaps of the other, and together they make a line that neither could play alone. The instruments are tuned in pairs that differ very slightly, so that a struck note seems to tremble and breathe. A set is made and tuned as one family and stays together. It is treated with respect. People avoid stepping over the instruments, and offerings are made before playing. In many villages the players are farmers, drivers and students who meet after dark and learn by listening, without sheet music and often without anybody famous.
 
 ## Guidance
 
-To be written.
+Play your part and leave the gaps. You may be exhausting yourself by trying to cover every note. The silence you leave is where someone else comes in. Who is your other half in this work, and have you listened to them lately? Slight differences between you are not a fault. In the right measure they are what makes the sound come alive.
 
 ## Cultural notes and sources
 
-None yet.
+Sources read for this card:
+- Wikipedia, Kotekan: https://en.wikipedia.org/wiki/Kotekan
+- World music textbook, Balinese gamelan: https://openwa.pressbooks.pub/bbccworldmusic/chapter/balinese-music-gamelan/
+- Visit Bali, Tumpek Krulut: https://visitbali.id/property/tumpek-krulut-gamelan-otonan-celebration-in-the-life-of-hindu-balinese
+
+Still needs a source:
+- Paired tuning and not stepping over instruments come from general knowledge.
 
 ## Open questions
 
-This is a seed idea drafted by an AI assistant. Every fact, spelling and association here needs checking by a cultural advisor.
+This text was drafted by an AI assistant from published sources. No Balinese advisor has read it yet.
+
+- Is it still considered wrong to step over a gamelan instrument in your community?

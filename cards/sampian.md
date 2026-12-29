@@ -1,7 +1,7 @@
 ---
 name: Sampian
 theme: offerings
-status: brainstorm
+status: review
 proposed_by: Long list (AI draft)
 artist:
 image:
@@ -12,20 +12,26 @@ advisor_review: pending
 
 ## Essence
 
-The crown of folded leaf placed on top of an offering.
+A crown of cut leaf is set on top, and the offering is ready to be received.
 
 ## Meaning
 
-To be written.
+The sampian is the last thing added. It is an ornament of young coconut leaf, sliced so finely that it trembles, pinned into fans, stars or fountains and placed at the very top of an offering. There are many kinds, and a person who knows them can tell what an offering is for by looking at its crown. A porosan, the little parcel of betel, is usually attached, so a sampian is more than decoration. On a small canang it may be no larger than a flower. On a grand gebogan it can spread wide enough to hide the fruit below. What it adds in weight is almost nothing. Without it, the thing underneath is only food.
 
 ## Guidance
 
-To be written.
+You are nearly done. The work has been solid, and now it wants its finishing touch, the light and careful part that turns a job into a gift. Do not skip it because you are tired. Tie the ribbon, read the letter over once more, set the table properly. Ask yourself what would show the other person that this was made for them.
 
 ## Cultural notes and sources
 
-None yet.
+Sources read for this card:
+- BASAbali Wiki, Sampian: https://dictionary.basabali.org/Sampian?setlang=id
+
+Still needs a source:
+- That a skilled person can read an offering by its sampian is an inference from the fact that each type has its own name and purpose.
 
 ## Open questions
 
-This is a long-list idea drafted by an AI assistant on 2026-12-02. Every fact, spelling and association here needs checking by a cultural advisor.
+This text was drafted by an AI assistant from published sources. No Balinese advisor has read it yet.
+
+- Can the type of sampian show what an offering is for?

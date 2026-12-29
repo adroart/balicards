@@ -1,7 +1,7 @@
 ---
 name: Otonan
 theme: ceremony
-status: brainstorm
+status: review
 proposed_by: Seed list (AI draft)
 artist:
 image:
@@ -12,20 +12,27 @@ advisor_review: pending
 
 ## Essence
 
-A birthday by the Pawukon calendar, celebrated every 210 days.
+Every 210 days your own day returns, and you are blessed for having been born.
 
 ## Meaning
 
-To be written.
+A Balinese person has a birthday every 210 days, on the same meeting of weeks in the Pawukon calendar. This is the otonan. The first is a large event. A child receives its place in the community, and hair may be cut. Later ones can be simple: offerings at the family temple, prayer, holy water, and a white thread tied around the wrist as a sign of purity and a steady heart. There may be no party at all. Attention goes to the soul that chose to come, to the ancestors it came through, and to the four spirit siblings who were born alongside. A mother will often remember her child's otonan more readily than the date on the passport.
 
 ## Guidance
 
-To be written.
+You are allowed to be glad that you exist. For one day, put aside what you have achieved and what you have not, and give thanks for having arrived. Tie a thread around your wrist, or choose a small sign that only you understand. Remember who carried you. If someone near you is having a hard time, bless their arrival too, out loud.
 
 ## Cultural notes and sources
 
-None yet.
+Sources read for this card:
+- NOW! Bali, Otonan: https://www.nowbali.co.id/otonan-birthday-celebrations-balinese-way/
+- NOW! Bali, childhood rites: https://www.nowbali.co.id/the-childhood-rites-of-the-balinese-life-cycle/
+
+Still needs a source:
+- That mothers often remember the otonan more readily is general observation.
 
 ## Open questions
 
-This is a seed idea drafted by an AI assistant. Every fact, spelling and association here needs checking by a cultural advisor.
+This text was drafted by an AI assistant from published sources. No Balinese advisor has read it yet.
+
+- Is it correct to mention the four spirit siblings in connection with otonan?

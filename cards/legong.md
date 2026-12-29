@@ -1,7 +1,7 @@
 ---
 name: Legong
 theme: arts
-status: brainstorm
+status: review
 proposed_by: Seed list (AI draft)
 artist:
 image:
@@ -12,20 +12,24 @@ advisor_review: pending
 
 ## Essence
 
-A refined classical dance of precise movement and expression.
+Every finger, glance and breath is placed, until discipline looks like flight.
 
 ## Meaning
 
-To be written.
+Legong is among the most refined of Balinese dances. Two or three young women, wrapped tightly in gold-painted cloth and crowned with flowers, move through long passages of quick, exact gesture. The eyes dart, the fingers tremble, the body dips and turns as one. It took shape at the courts, and one account traces it to a prince of Sukawati who, during illness, dreamed of heavenly maidens dancing. A common version tells of the king of Lasem, who captures a princess and goes to war despite the warning of a bird. Dancers used to begin as small children, with a teacher moving their arms from behind until the shape lived in the body. What seems weightless has been repeated thousands of times.
 
 ## Guidance
 
-To be written.
+Refine it. The large effort has been made, and now attention belongs in the fingertips: the wording, the timing, the look you give as you say it. Practise one small thing until it becomes easy. Allow someone skilled to correct you without taking offence. And if a bird has been warning you about the direction you are taking, stop dancing long enough to listen.
 
 ## Cultural notes and sources
 
-None yet.
+Sources read for this card:
+- Wikipedia, Legong: https://en.wikipedia.org/wiki/Legong
+- UNESCO, three genres of traditional dance in Bali: https://ich.unesco.org/en/RL/three-genres-of-traditional-dance-in-bali-00617
 
 ## Open questions
 
-This is a seed idea drafted by an AI assistant. Every fact, spelling and association here needs checking by a cultural advisor.
+This text was drafted by an AI assistant from published sources. No Balinese advisor has read it yet.
+
+- Is the dream of the Sukawati prince the origin story you would tell?

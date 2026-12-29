@@ -1,7 +1,7 @@
 ---
 name: Jatiluwih
 theme: water
-status: brainstorm
+status: review
 proposed_by: Long list (AI draft)
 artist:
 image:
@@ -12,20 +12,27 @@ advisor_review: pending
 
 ## Essence
 
-Terraced rice fields of the subak cultural landscape, recognised by UNESCO.
+Terraces follow the shape of the mountain, one curve listening to the next.
 
 ## Meaning
 
-To be written.
+At Jatiluwih, on the southern slopes of Gunung Batukaru, rice terraces spread across the hills in long, uneven steps. No architect drew them. Generations of farmers cut each edge to fit the contour, so that water could move from field to field by its own weight. The area lies within the subak landscape of the Batukaru mountains, part of the World Heritage listing of 2012. Some farmers here still grow a tall heritage rice that takes far longer to ripen than modern kinds. Its red grain is sold in small bags along the path. A visitor sees a view. A farmer sees leaks, weeds, neighbours, a calendar and a grandfather's work that has to be done again this season.
 
 ## Guidance
 
-To be written.
+Something large is being made through small, repeated edges. You may wish for one dramatic change, but look at what your steady days have already shaped. Follow the contour: work with your energy, your place and your season rather than against them. Repair one small wall today. In a few years people may call it a landscape.
 
 ## Cultural notes and sources
 
-None yet.
+Sources read for this card:
+- UNESCO, the subak landscape of Bali: https://whc.unesco.org/en/list/1194
+- Mongabay, water temple priests and rice: https://news.mongabay.com/2024/08/in-bali-water-temple-priests-guide-a-sustainable-rice-production-system/
+
+Still needs a source:
+- "Southern slopes of Batukaru" and the ripening time come from general knowledge.
 
 ## Open questions
 
-This is a long-list idea drafted by an AI assistant on 2026-12-02. Every fact, spelling and association here needs checking by a cultural advisor.
+This text was drafted by an AI assistant from published sources. No Balinese advisor has read it yet.
+
+- Is the heritage red rice still grown at Jatiluwih as described?

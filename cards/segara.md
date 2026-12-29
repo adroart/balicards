@@ -1,7 +1,7 @@
 ---
 name: Segara: The Sea
 theme: nature
-status: brainstorm
+status: review
 proposed_by: Seed list (AI draft)
 artist:
 image:
@@ -12,20 +12,26 @@ advisor_review: pending
 
 ## Essence
 
-The ocean, a place of purification and of powerful forces to be respected.
+At the edge of the land the sea keeps taking, cleaning and giving back.
 
 ## Meaning
 
-To be written.
+Segara is the sea. In Balinese thinking it lies at the low end of the axis that begins with the mountain, and it receives everything that the rivers bring down. People have long been careful with it. Its currents are strong, and powerful beings are said to live there. But low does not mean worthless. The sea is where a village carries its sacred objects before Nyepi, where people bathe on the morning after Saraswati day, and where the ashes of the dead are finally let go. Its water can itself be used as tirta. Mountain and sea form a pair, and in ritual the two are often joined. The rain on the peak was once a wave. On this small island neither is ever very far away.
 
 ## Guidance
 
-To be written.
+Let the tide do some of the work. You have been holding things that water would carry better: old sorrow, a plan that ended, words you never sent. Go to the shore if you can, or stand by any water. Give one thing back. Do not turn away at once, though. Wait until you have also noticed what the sea has left at your feet.
 
 ## Cultural notes and sources
 
-None yet.
+Sources read for this card:
+- NOW! Bali, when the Balinese go to the sea: https://www.nowbali.co.id/when-the-balinese-go-to-the-sea/
+- NOW! Bali, Bali's sacred waters: https://www.nowbali.co.id/balis-sacred-waters-and-its-many-roles-across-the-island/
+- Wikipedia, Melasti: https://en.wikipedia.org/wiki/Melasti
+- What's New Indonesia, Banyu Pinaruh: https://whatsnewindonesia.com/bali/water-wisdom-profound-meaning-banyu-pinaruh-ceremony
 
 ## Open questions
 
-This is a seed idea drafted by an AI assistant. Every fact, spelling and association here needs checking by a cultural advisor.
+This text was drafted by an AI assistant from published sources. No Balinese advisor has read it yet.
+
+- Is it right to describe the sea as both the low end of the axis and a place of purity?

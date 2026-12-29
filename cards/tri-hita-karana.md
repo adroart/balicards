@@ -1,7 +1,7 @@
 ---
 name: Tri Hita Karana
 theme: philosophy
-status: brainstorm
+status: review
 proposed_by: Seed list (AI draft)
 artist:
 image:
@@ -12,20 +12,25 @@ advisor_review: pending
 
 ## Essence
 
-Three sources of wellbeing: harmony with the divine, with one another and with nature.
+Wellbeing has three roots, and the tree leans when one of them is dry.
 
 ## Meaning
 
-To be written.
+Tri Hita Karana can be translated as the three causes of wellbeing. They are parahyangan, harmony with the divine; pawongan, harmony among people; and palemahan, harmony with the natural world. You can see them at work in a subak, where a shared temple, a farmers' meeting and a clean canal all serve the same rice. The phrase itself is fairly young. It was formulated in the second half of the twentieth century and has since appeared in planning laws, hotel awards and a UNESCO listing. Some Balinese writers point out that the words are at times used to decorate projects that harm the land. The practice under the words is older, and asks something difficult: that none of the three be traded away for the others.
 
 ## Guidance
 
-To be written.
+Check the three roots. When did you last make time for what you hold sacred? For the people around you? For the living place that feeds you? One of them is probably dry. You need not repair your whole life. Give water to that one root this week, and watch what happens to the other two. Be wary, too, of talking about balance instead of practising it.
 
 ## Cultural notes and sources
 
-None yet.
+Sources read for this card:
+- Wikipedia, Tri Hita Karana: https://en.wikipedia.org/wiki/Tri_Hita_Karana
+- Ecology and Society, on Tri Hita Karana: https://ecologyandsociety.org/vol31/iss4/art5/
+- UNESCO, the subak landscape of Bali: https://whc.unesco.org/en/list/1194
 
 ## Open questions
 
-This is a seed idea drafted by an AI assistant. Every fact, spelling and association here needs checking by a cultural advisor.
+This text was drafted by an AI assistant from published sources. No Balinese advisor has read it yet.
+
+- Is it fair to say that the phrase dates from the second half of the twentieth century, while the practice is older?

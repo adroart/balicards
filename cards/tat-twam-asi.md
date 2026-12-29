@@ -1,7 +1,7 @@
 ---
 name: Tat Twam Asi
 theme: philosophy
-status: brainstorm
+status: review
 proposed_by: Seed list (AI draft)
 artist:
 image:
@@ -12,20 +12,25 @@ advisor_review: pending
 
 ## Essence
 
-"I am you, you are me", the teaching of seeing oneself in others.
+You are that, and the one in front of you is you.
 
 ## Meaning
 
-To be written.
+Tat Twam Asi is a Sanskrit sentence from the Chandogya Upanishad, usually translated "you are that". In the old text a father teaches his son that the essence of everything and the essence of his own self are the same. In Bali the phrase has become an everyday ethic: I am you, and you are me. If I hurt you, I hurt myself. If I help you, I am helped. Children learn it at school, and people quote it when they talk about helping neighbours or about living alongside those of other faiths. It is easy to say and hard to practise with a rude driver or a difficult relative. The teaching does not ask you to like everyone. It asks you to notice who is looking back at you.
 
 ## Guidance
 
-To be written.
+Choose the person who is irritating you most. Imagine for one minute that you woke up as them, with their back pain, their debts and their memories. You do not have to agree with them or let them harm you. Only see. Then turn the same look on yourself, for you may be the one you treat as a stranger. What would you do differently for someone who was you?
 
 ## Cultural notes and sources
 
-None yet.
+Sources read for this card:
+- Wikipedia, Tat Tvam Asi: https://en.wikipedia.org/wiki/Tat_Tvam_Asi
+- UHN Sugriwa journal, Tat Twam Asi (Indonesian): https://ojs.uhnsugriwa.ac.id/index.php/JYK/article/download/334/168/336
+- Indonesian Ministry of Religious Affairs, basic concepts of Hindu religion: https://bimashindu.kemenag.go.id/english-corner-hindu/the-basic-concepts-of-hindu-religion-6q3m1
 
 ## Open questions
 
-This is a seed idea drafted by an AI assistant. Every fact, spelling and association here needs checking by a cultural advisor.
+This text was drafted by an AI assistant from published sources. No Balinese advisor has read it yet.
+
+- Is "I am you, and you are me" the explanation most commonly taught in Bali?

@@ -1,7 +1,7 @@
 ---
 name: Nelubulanin: Three Months
 theme: ceremony
-status: brainstorm
+status: review
 proposed_by: Long list (AI draft)
 artist:
 image:
@@ -12,20 +12,27 @@ advisor_review: pending
 
 ## Essence
 
-The ceremony when a baby's feet touch the earth for the first time.
+At three months a child's feet meet the earth, and the world says welcome.
 
 ## Meaning
 
-To be written.
+For the first months of life a Balinese baby is carried everywhere. The newcomer is felt to be still close to the gods, and the ground is kept away from its feet. At three months by the Pawukon count, 105 days, comes nelubulanin. Offerings are made, holy water is sprinkled, and the child is given its place among people. In many families this is when the feet touch the earth for the first time, sometimes on a drawing or a tray prepared for the occasion. Grandparents crowd round. Elsewhere the same moment is kept for the first otonan at 210 days, and details vary from one village to another. Somebody steadies the baby, and two small soles press down.
 
 ## Guidance
 
-To be written.
+A first step is near, and it deserves a ceremony. Whatever is new in you, a project, a love, a way of being, has been carried long enough and wants to feel the ground. Go gently. Ask someone kind to hold you by the arms. Take off your shoes today and stand on real earth for a minute. Notice that it holds you.
 
 ## Cultural notes and sources
 
-None yet.
+Sources read for this card:
+- NOW! Bali, childhood rites: https://www.nowbali.co.id/the-childhood-rites-of-the-balinese-life-cycle/
+- Wikipedia, Nelu Bulanin: https://en.wikipedia.org/wiki/Nelu_Bulanin
+
+Still needs a source:
+- The drawing or tray under the feet comes from general knowledge.
 
 ## Open questions
 
-This is a long-list idea drafted by an AI assistant on 2026-12-02. Every fact, spelling and association here needs checking by a cultural advisor.
+This text was drafted by an AI assistant from published sources. No Balinese advisor has read it yet.
+
+- In your village, do a child's feet first touch the ground at 105 days?

@@ -1,7 +1,7 @@
 ---
 name: The Four Lakes
 theme: water
-status: brainstorm
+status: review
 proposed_by: Long list (AI draft)
 artist:
 image:
@@ -12,20 +12,26 @@ advisor_review: pending
 
 ## Essence
 
-Batur, Beratan, Buyan and Tamblingan, the mountain lakes that feed Bali's springs and fields.
+Four mountain lakes hold the rain in stillness and feed the island through hidden ways.
 
 ## Meaning
 
-To be written.
+Batur, Beratan, Buyan and Tamblingan lie in old volcanic craters high above the hotels and beaches. Batur is the largest. Buyan and Tamblingan are neighbours that were once a single lake. Balinese people regard these waters as sacred, and temples for the goddess Dewi Danu stand beside them. Farmers from far below travel up with offerings, because they understand that lake, spring, river and rice field are one body of water. UNESCO's description of the Bali landscape records the belief that Batur's crater lake is the origin of every spring and river. Mist closes over the lakes most afternoons. It is easy to mistake them for scenery, until you remember that somebody's dinner depends on them.
 
 ## Guidance
 
-To be written.
+Look for your high lake, the still place where your energy collects before it goes out to everyone. How full is it? You cannot keep feeding fields from an empty crater. Protect some quiet at the source this week: an hour with no visitors and no output. What reaches other people later will be clearer for it.
 
 ## Cultural notes and sources
 
-None yet.
+Sources read for this card:
+- NOW! Bali, the great lakes: https://nowbali.co.id/great-lakes-bali/
+- NOW! Bali, Bali's sacred waters: https://www.nowbali.co.id/balis-sacred-waters-and-its-many-roles-across-the-island/
+- UNESCO, the subak landscape of Bali: https://whc.unesco.org/en/list/1194
 
 ## Open questions
 
-This is a long-list idea drafted by an AI assistant on 2026-12-02. Every fact, spelling and association here needs checking by a cultural advisor.
+This text was drafted by an AI assistant from published sources. No Balinese advisor has read it yet.
+
+- Is it right to describe all four lakes as sacred in the same way?
+- Is Dewi Danu honoured at all four lakes?

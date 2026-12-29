@@ -1,7 +1,7 @@
 ---
 name: Dewasa Ayu: The Good Day
 theme: calendar
-status: brainstorm
+status: review
 proposed_by: Long list (AI draft)
 artist:
 image:
@@ -12,20 +12,26 @@ advisor_review: pending
 
 ## Essence
 
-Choosing an auspicious day for a ceremony, a building or a journey.
+The right act waits for its right hour.
 
 ## Meaning
 
-To be written.
+Before a wedding, a cremation, a tooth filing or the building of a house, a Balinese family looks for dewasa ayu, a good day. They may read the printed calendar, but for important matters they consult a priest or someone skilled in wariga, the knowledge of time. Several cycles are weighed together: the week, the day, the lunar month and the hour. According to one account the hour carries the most weight, so a poor day can be rescued by a good moment. Each day has its own ala, what goes badly, and ayu, what goes well. One is fine for planting and poor for travelling. Time in this view is textured like land, and it makes sense to look before you put down a foot.
 
 ## Guidance
 
-To be written.
+Ask when, as well as whether. You may have a good idea at a poor moment. If you meet resistance everywhere, wait and prepare, and watch for the opening. If you have been waiting for a perfect day, remember that a good hour is enough. Pick a time in the coming week, write it down, and treat it as an appointment with something sacred.
 
 ## Cultural notes and sources
 
-None yet.
+Sources read for this card:
+- NOW! Bali, choosing auspicious days: https://www.nowbali.co.id/how-do-the-balinese-choose-their-auspicious-days/
+
+Still needs a source:
+- Wariga as the name of this knowledge, and ala as the opposite of ayu, are common in the search results but the pages were not read in full.
 
 ## Open questions
 
-This is a long-list idea drafted by an AI assistant on 2026-12-02. Every fact, spelling and association here needs checking by a cultural advisor.
+This text was drafted by an AI assistant from published sources. No Balinese advisor has read it yet.
+
+- Is the hour (dauh) considered more important than the day?

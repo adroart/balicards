@@ -1,7 +1,7 @@
 ---
 name: Dupa: Incense
 theme: offerings
-status: brainstorm
+status: review
 proposed_by: Long list (AI draft)
 artist:
 image:
@@ -12,20 +12,28 @@ advisor_review: pending
 
 ## Essence
 
-The smoke that carries prayers and brings fire into every offering.
+A small fire, a line of smoke, and the prayer knows which way to go.
 
 ## Meaning
 
-To be written.
+Dupa is incense. Very little happens in Balinese prayer without it. Once an offering is in place a stick is lit, and with a few soft movements of the hand, palm turned upward, the person wafts its essence toward the gods. The smoke carries what words cannot. Fire is present in it too, as witness, and so a single stick brings flame, air, scent and ash together. During prayer the hands are often passed over the smoke to purify them before being raised. Among the nine guardians, incense is the emblem of Maheswara in the southeast. Walk through any village at dawn or dusk and the lanes smell of it. For many who have left the island, that scent is home.
 
 ## Guidance
 
-To be written.
+Send it up. You have done what your hands can do, and the rest is not in your control. Light something, a candle or a stick of incense, and say clearly what you hope for. Watch the smoke: it rises, bends, and disappears without holding any shape. Let your wish travel like that. Then open a window, and get on with the evening.
 
 ## Cultural notes and sources
 
-None yet.
+Sources read for this card:
+- Wikipedia, Canang sari: https://en.wikipedia.org/wiki/Canang_sari
+- Bali.live, the philosophy of Balinese offerings: https://bali.live/p/the-philosophy-of-balinese-offerings-or-on-the-essence-of-a-beautiful-purpose
+- NOW! Bali, flags of the nine guardians: https://www.nowbali.co.id/kober-dewata-nawa-sanga-flags-of-the-nine-guardians/
+
+Still needs a source:
+- Fire as witness and passing the hands over the smoke come from general knowledge.
 
 ## Open questions
 
-This is a long-list idea drafted by an AI assistant on 2026-12-02. Every fact, spelling and association here needs checking by a cultural advisor.
+This text was drafted by an AI assistant from published sources. No Balinese advisor has read it yet.
+
+- Is incense described as a witness (saksi) in your tradition?

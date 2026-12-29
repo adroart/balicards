@@ -1,7 +1,7 @@
 ---
 name: Saiban: The First Portion
 theme: offerings
-status: brainstorm
+status: review
 proposed_by: Long list (AI draft)
 artist:
 image:
@@ -12,20 +12,23 @@ advisor_review: pending
 
 ## Essence
 
-Small portions of each day's cooked food, offered before the family eats.
+The first spoonful of the day's rice belongs to someone else.
 
 ## Meaning
 
-To be written.
+After the morning cooking and before anybody eats, someone in the house cuts small squares of banana leaf and puts a pinch of rice on each, with a little of whatever else has been made. These are saiban, also called yadnya sesa, and they are set out at the places that sustain the household: the stove, the well or tap, the rice store, the gate, the family shrine. No special dish is needed. The point is the order. The fire, the water, the ground and the ancestors eat first, and then the family does. Teachers often connect the custom with a line in the Bhagavad Gita about those who eat only what is left after offering. The leaves are gone in minutes, usually to ants and chickens.
 
 ## Guidance
 
-To be written.
+Before you take, give a little. Look at the order of your day and see who gets the first portion: your phone, your fears, your employer? Move one thing forward. Offer the first minutes, the first coin or the first bite to what sustains you. It will be small enough that you will hardly miss it. That is why it can be done every day.
 
 ## Cultural notes and sources
 
-None yet.
+Sources read for this card:
+- What's New Indonesia, Banten Saiban: https://whatsnewindonesia.com/bali/banten-saiban-balis-little-big-offering-spiritual-nourishment
 
 ## Open questions
 
-This is a long-list idea drafted by an AI assistant on 2026-12-02. Every fact, spelling and association here needs checking by a cultural advisor.
+This text was drafted by an AI assistant from published sources. No Balinese advisor has read it yet.
+
+- Are the places listed (stove, water, rice store, gate, shrine) right for your household?

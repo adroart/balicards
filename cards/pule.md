@@ -1,7 +1,7 @@
 ---
 name: Pule: The Mask Tree
 theme: nature
-status: brainstorm
+status: review
 proposed_by: Long list (AI draft)
 artist:
 image:
@@ -12,20 +12,24 @@ advisor_review: pending
 
 ## Essence
 
-The tree whose wood is carved into sacred masks, cut only with ceremony.
+Before the mask there is a tree, and before the cut there is a question.
 
 ## Meaning
 
-To be written.
+Pule is a tall tree with pale, light wood, and it is the usual choice for sacred masks. It is often found near temples and graveyards and is felt to be full of power, so nobody simply cuts one down. When a mask is needed the carver, or undagi tapel, looks for a favourable day. Offerings are made and the tree is asked. In some cases only a swelling on the trunk is taken, a piece that is said to be pregnant, so that the tree can go on living. Then come months of carving, many layers of paint and, at last, a ceremony to invite a spirit into the finished face. When a masked dancer turns and you feel looked at, this is where it began: with permission.
 
 ## Guidance
 
-To be written.
+Ask before you take. Something you want, a favour, a story, a person's time, part of the earth, belongs to a living being. Slow down and find the right day. Make your request openly and be ready for no. If the answer is yes, take only what you need and leave the tree standing. What is made this way will carry a different kind of life.
 
 ## Cultural notes and sources
 
-None yet.
+Sources read for this card:
+- NOW! Bali, the mask carvers: https://www.nowbali.co.id/undagi-tapel-the-mask-carvers/
 
 ## Open questions
 
-This is a long-list idea drafted by an AI assistant on 2026-12-02. Every fact, spelling and association here needs checking by a cultural advisor.
+This text was drafted by an AI assistant from published sources. No Balinese advisor has read it yet.
+
+- Is it right that only part of a living tree is taken for some masks?
+- Is it acceptable to mention the ceremony that brings a mask to life?

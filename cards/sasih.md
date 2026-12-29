@@ -1,7 +1,7 @@
 ---
 name: Sasih: The Lunar Months
 theme: calendar
-status: brainstorm
+status: review
 proposed_by: Long list (AI draft)
 artist:
 image:
@@ -12,20 +12,27 @@ advisor_review: pending
 
 ## Essence
 
-The twelve months of the Saka calendar, each with its own character and ceremonies.
+Twelve moons cross the year, and each asks something different of the island.
 
 ## Meaning
 
-To be written.
+Alongside the 210 day Pawukon, Bali follows the Saka calendar, which counts by the moon. Its months are called sasih and most are simply numbered: Kasa, Karo, Katiga, Kapat and on to Kadasa, the tenth, followed by Jyestha and Sadha. Each begins after a dark moon, grows to full and wanes again. The moods differ. Kapat, the fourth, is loved for its flowers and its festivals. The seventh holds the vigil of Siwaratri. The ninth closes with noise and cleansing, and the first day of the tenth is Nyepi. Because twelve moons are shorter than the year of the sun, an extra month is added from time to time, so the months do not drift away from their seasons.
 
 ## Guidance
 
-To be written.
+Some months are for flowering and some are for cleaning. Which one are you in, honestly? You may be asking yourself to blossom in a season that is made for rest or repair. Give this present month a name of your own. Let the name decide what you say yes to. And if you are far behind, remember that even the calendar adds extra time when it needs to.
 
 ## Cultural notes and sources
 
-None yet.
+Sources read for this card:
+- Wikipedia, Balinese saka calendar: https://en.wikipedia.org/wiki/Balinese_saka_calendar
+
+Still needs a source:
+- Kapat as a month loved for flowers comes from general knowledge.
 
 ## Open questions
 
-This is a long-list idea drafted by an AI assistant on 2026-12-02. Every fact, spelling and association here needs checking by a cultural advisor.
+This text was drafted by an AI assistant from published sources. No Balinese advisor has read it yet.
+
+- Are these spellings of the months the ones you prefer (for example Jyestha or Desta, Sadha or Asada)?
+- Is Kapat known as a month of flowers?

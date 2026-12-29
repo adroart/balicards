@@ -1,7 +1,7 @@
 ---
 name: Pemangku
 theme: daily-life
-status: brainstorm
+status: review
 proposed_by: Seed list (AI draft)
 artist:
 image:
@@ -12,20 +12,28 @@ advisor_review: pending
 
 ## Essence
 
-The temple priest who serves the community and tends its temple.
+Dressed in white, he sweeps the courtyard first and speaks to the gods afterwards.
 
 ## Meaning
 
-To be written.
+A pemangku is the priest who takes care of a particular temple. He, or in some places she, is an ordinary villager, with a rice field or a shop, who has been called to serve. The call may come through family line, a choice by the community or a message given in trance, and it is not always welcome. There are stories of people who refused, fell ill and at last accepted. After a purification ceremony called mawinten the priest wears white, keeps certain rules, leads prayers, offers what people bring and gives out holy water. A pemangku is distinct from the pedanda, a high priest of Brahmana family with long textual training. Much of the work is humble. Someone has to unlock the gate, light the incense and rake the leaves.
 
 ## Guidance
 
-To be written.
+A service has chosen you. It may not be glamorous, and you may have tried to look the other way. Consider what would happen if you simply said yes and did the first small duty. Sweep, open the gate, light the lamp. Authority will follow in its own time. And if you have been serving for years without rest, let somebody else rake the leaves today.
 
 ## Cultural notes and sources
 
-None yet.
+Sources read for this card:
+- NOW! Bali, refusing to become a mangku: https://www.nowbali.co.id/refusing-become-mangku-priest/
+- NOW! Bali, Bali's sacred waters: https://www.nowbali.co.id/balis-sacred-waters-and-its-many-roles-across-the-island/
+
+Still needs a source:
+- Women as pemangku and the description of the pedanda come from general knowledge.
 
 ## Open questions
 
-This is a seed idea drafted by an AI assistant. Every fact, spelling and association here needs checking by a cultural advisor.
+This text was drafted by an AI assistant from published sources. No Balinese advisor has read it yet.
+
+- Are women pemangku common enough to mention in this way?
+- Is it acceptable to mention illness after refusing the call?
